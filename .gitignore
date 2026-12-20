@@ -4,6 +4,7 @@ engine/*.o
 engine/*.out
 frontend/dist/
 frontend/node_modules/
+.cache_mallas_pdfs/
 
 # OS / Editor
 .DS_Store

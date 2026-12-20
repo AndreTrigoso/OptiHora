@@ -12,16 +12,19 @@ import {
   type MiUlimaParseResult,
 } from '../services/miUlimaParser';
 import { useUlimaProfs } from '../services/ulimaProfs';
+import { MainNavTabs, type MainTab } from './MainNavTabs';
 import { TUTORIAL_STEPS, TutorialPreview } from './TutorialPreview';
 
 interface OnboardingScreenProps {
+  activeTab: MainTab;
+  onTabChange: (tab: MainTab) => void;
   onHtmlParsed: (result: MiUlimaParseResult) => void;
-  onStartDemo: () => void;
 }
 
 export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
+  activeTab,
+  onTabChange,
   onHtmlParsed,
-  onStartDemo,
 }) => {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [isDragging, setIsDragging] = useState(false);
@@ -84,7 +87,9 @@ export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
             </div>
           </div>
 
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
+          <MainNavTabs activeTab={activeTab} onChange={onTabChange} />
+
+          <span className="hidden items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700 sm:inline-flex">
             <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
             100% gratis · Privado
           </span>
@@ -94,7 +99,7 @@ export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
       {/* Centered 2-Column Hero */}
       <main className="mx-auto flex max-w-6xl flex-col justify-center px-4 py-10 sm:px-6 lg:py-14">
         <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-10">
-          {/* Left Column: Title + Big Drag & Drop + Demo Button */}
+          {/* Left Column: Title + Big Drag & Drop */}
           <div className="flex flex-col gap-6 lg:col-span-6">
             <div>
               <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#FFD6BF] bg-[#FFF4ED] px-3 py-1 text-xs font-semibold text-[#D95314]">
@@ -173,20 +178,9 @@ export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
                 </div>
               )}
 
-              <div className="mt-4 flex flex-col items-center justify-between gap-3 border-t border-gray-100 pt-4 sm:flex-row">
-                <button
-                  type="button"
-                  onClick={onStartDemo}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-gray-300 bg-white px-4 py-2.5 text-xs font-bold text-[#111827] transition hover:border-[#F26522] hover:bg-[#FFF4ED] hover:text-[#D95314] sm:w-auto"
-                >
-                  <Sparkles className="h-3.5 w-3.5 text-[#F26522]" />
-                  Probar con Ciclo Demo
-                </button>
-
-                <div className="flex items-center gap-1.5 text-[11px] text-[#4B5563]">
-                  <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-600" />
-                  <span>100% en tu navegador · Nunca pedimos tu contraseña</span>
-                </div>
+              <div className="mt-4 flex items-center justify-center gap-1.5 border-t border-gray-100 pt-4 text-[11px] text-[#4B5563]">
+                <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-600" />
+                <span>100% en tu navegador · Nunca pedimos tu contraseña</span>
               </div>
             </div>
           </div>

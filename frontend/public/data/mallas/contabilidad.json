@@ -1,0 +1,685 @@
+[
+  {
+    "code": "510003",
+    "name": "Lenguaje y Comunicación I",
+    "cycle": 1,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510007",
+    "name": "Ética Ciudadana",
+    "cycle": 1,
+    "credits": 2,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510016",
+    "name": "Matemática Aplicada a los Negocios I",
+    "cycle": 1,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510006",
+    "name": "Procesos Psicológicos",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6508",
+    "name": "Metodologías de Investigación",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510008",
+    "name": "Historia Económica Nacional Contemporánea",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510010",
+    "name": "Filosofía Aplicada",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6511",
+    "name": "Lenguaje y Comunicación II",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "6510",
+    "name": "Economía y Empresa",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510011",
+    "name": "Introducción al Comercio Internacional",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6502",
+    "name": "Estadística Básica para los Negocios",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510016"
+    ]
+  },
+  {
+    "code": "510017",
+    "name": "Matemática Aplicada a los Negocios II",
+    "cycle": 2,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "510016"
+    ]
+  },
+  {
+    "code": "520030",
+    "name": "Fundamentos de Administración / Management Fundamentals",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6510"
+    ]
+  },
+  {
+    "code": "520031",
+    "name": "Estadística para la Gestión Empresarial I",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6502"
+    ]
+  },
+  {
+    "code": "540047",
+    "name": "Fundamentos de Finanzas",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "510017"
+    ]
+  },
+  {
+    "code": "4123",
+    "name": "Contabilidad General",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "510017"
+    ]
+  },
+  {
+    "code": "520004",
+    "name": "Herramientas Informáticas para la Gestión I",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6510"
+    ]
+  },
+  {
+    "code": "520034",
+    "name": "Estadística para la Gestión Empresarial II",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520031"
+    ]
+  },
+  {
+    "code": "540023",
+    "name": "Planeamiento Estratégico",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520030"
+    ]
+  },
+  {
+    "code": "3326",
+    "name": "Microeconomía / Microeconomics",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6510"
+    ]
+  },
+  {
+    "code": "4384",
+    "name": "Costos y Presupuestos",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "4123"
+    ]
+  },
+  {
+    "code": "520035",
+    "name": "Herramientas Informáticas para la Gestión II",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520004"
+    ]
+  },
+  {
+    "code": "540021",
+    "name": "Principios de Contabilidad Financiera",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "4123"
+    ]
+  },
+  {
+    "code": "3325",
+    "name": "Macroeconomía / Macroeconomics",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "3326"
+    ]
+  },
+  {
+    "code": "4125",
+    "name": "Elaboración de Estados Financieros",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "540047",
+      "4384"
+    ]
+  },
+  {
+    "code": "540022",
+    "name": "Contabilidad Gerencial",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "4384"
+    ]
+  },
+  {
+    "code": "520038",
+    "name": "Gestión Legal Empresarial",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "540023"
+    ]
+  },
+  {
+    "code": "520036",
+    "name": "Diseño Organizacional / Organizational Design",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "540023"
+    ]
+  },
+  {
+    "code": "540025",
+    "name": "Gestión Tributaria",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "540021"
+    ]
+  },
+  {
+    "code": "540026",
+    "name": "Análisis y Planeamiento Financiero / Financial Analysis and Planning",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "4125"
+    ]
+  },
+  {
+    "code": "540027",
+    "name": "Auditoría Interna y Cumplimiento",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520036"
+    ]
+  },
+  {
+    "code": "540004",
+    "name": "Contabilidad Financiera Intermedia",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "540021"
+    ]
+  },
+  {
+    "code": "540005",
+    "name": "Impuesto a la Renta",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "540025"
+    ]
+  },
+  {
+    "code": "520044",
+    "name": "Tecnologías de la Información para la Gestión / I.T. for Management",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520035"
+    ]
+  },
+  {
+    "code": "540007",
+    "name": "Auditoría Financiera I",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "540027"
+    ]
+  },
+  {
+    "code": "540028",
+    "name": "Finanzas Corporativas I",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "540026"
+    ]
+  },
+  {
+    "code": "520049",
+    "name": "Legislación Laboral",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520038"
+    ]
+  },
+  {
+    "code": "4305",
+    "name": "Impuestos Indirectos",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "540005"
+    ]
+  },
+  {
+    "code": "520048",
+    "name": "Taller de Liderazgo y Habilidades Gerenciales",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520036"
+    ]
+  },
+  {
+    "code": "540031",
+    "name": "Contabilidad Internacional para el Sector Público",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "540004"
+    ]
+  },
+  {
+    "code": "540032",
+    "name": "Gestión Bancaria",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "540026"
+    ]
+  },
+  {
+    "code": "4225",
+    "name": "Seminario de Informática Contable",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520035"
+    ]
+  },
+  {
+    "code": "540033",
+    "name": "Banca de Inversión",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "540028"
+    ]
+  },
+  {
+    "code": "540034",
+    "name": "Introducción a la Investigación Contable",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "540004"
+    ]
+  },
+  {
+    "code": "540009",
+    "name": "Contabilidad Financiera Avanzada",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "540004"
+    ]
+  },
+  {
+    "code": "520058",
+    "name": "Taller de Emprendimiento y Creación de Negocios",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520048"
+    ]
+  },
+  {
+    "code": "520060",
+    "name": "Ética y Sostenibilidad Empresarial / Ethics and Business Sustainability",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520049"
+    ]
+  },
+  {
+    "code": "540035",
+    "name": "Gerencia de Activos Financieros",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "540028"
+    ]
+  },
+  {
+    "code": "540036",
+    "name": "Tributación Sectorial",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "540005"
+    ]
+  },
+  {
+    "code": "540037",
+    "name": "ERP para la Gestión Empresarial",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520044"
+    ]
+  },
+  {
+    "code": "540038",
+    "name": "Auditoría Forense",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "540007"
+    ]
+  },
+  {
+    "code": "540010",
+    "name": "Seminario de Investigación Contable I",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "540034"
+    ]
+  },
+  {
+    "code": "4216",
+    "name": "Finanzas Corporativas II",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "540028"
+    ]
+  },
+  {
+    "code": "520068",
+    "name": "Inteligencia de Negocios / Business Intelligence",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520044"
+    ]
+  },
+  {
+    "code": "540040",
+    "name": "Auditoría Financiera II",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "540007"
+    ]
+  },
+  {
+    "code": "2165",
+    "name": "Juego de Negocios",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520058"
+    ]
+  },
+  {
+    "code": "3276",
+    "name": "Herramientas Informáticas para las Finanzas",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "540033"
+    ]
+  },
+  {
+    "code": "3319",
+    "name": "Gestión de Inversiones I",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "540033"
+    ]
+  },
+  {
+    "code": "540042",
+    "name": "Tributación Internacional y Precios de Transferencia",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "540005"
+    ]
+  },
+  {
+    "code": "540043",
+    "name": "Normas Internacionales de Información Financiera: Perspectiva Tributaria",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "540009"
+    ]
+  },
+  {
+    "code": "520514",
+    "name": "Marketing Personal",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520058"
+    ]
+  },
+  {
+    "code": "520074",
+    "name": "Seguridad, Salud Ocupacional y Bienestar Organizacional",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520049"
+    ]
+  },
+  {
+    "code": "540013",
+    "name": "Seminario de Investigación Contable II",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "540010"
+    ]
+  },
+  {
+    "code": "540045",
+    "name": "Dirección Financiera Aplicada",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "4216"
+    ]
+  },
+  {
+    "code": "540014",
+    "name": "Contabilidad Financiera de Grupos Económicos",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "540009"
+    ]
+  },
+  {
+    "code": "3321",
+    "name": "Gestión de Inversiones II",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "3319"
+    ]
+  },
+  {
+    "code": "4140",
+    "name": "Auditoría y Planeamiento Tributario",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "540005"
+    ]
+  },
+  {
+    "code": "540046",
+    "name": "Analítica de Negocios / Business Analytics",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520068"
+    ]
+  },
+  {
+    "code": "520082",
+    "name": "Gestión de Riesgos y Seguros",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "4216"
+    ]
+  },
+  {
+    "code": "520083",
+    "name": "Coaching, Mindfulness e Inteligencia Emocional",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520048"
+    ]
+  }
+]

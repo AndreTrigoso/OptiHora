@@ -1,4 +1,4 @@
-import { COURSE_PALETTES } from '../data/demoData';
+import { COURSE_PALETTES } from '../data/scheduleDefaults';
 import type { Course, Modality, Section, TimeBlock } from '../types/schedule';
 import { blocksToMask, hourToSlot, NUM_DAYS } from '../utils/bitmask';
 import { findProfessorInCache, loadUlimaProfs } from './ulimaProfs';

@@ -1,0 +1,766 @@
+[
+  {
+    "code": "510003",
+    "name": "Lenguaje y Comunicación I",
+    "cycle": 1,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "51007",
+    "name": "Ética Ciudadana",
+    "cycle": 1,
+    "credits": 2,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510016",
+    "name": "Matemática Aplicada a los Negocios I",
+    "cycle": 1,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510006",
+    "name": "Procesos Psicológicos",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6508",
+    "name": "Metodologías de la Investigación",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510008",
+    "name": "Historia Económica Nacional Contemporánea",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510010",
+    "name": "Filosofía Aplicada",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6511",
+    "name": "Lenguaje y Comunicación II",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "51007",
+      "510003"
+    ]
+  },
+  {
+    "code": "6510",
+    "name": "Economía y Empresa",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510011",
+    "name": "Introducción al ComercioInternacional",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6502",
+    "name": "Estadística Básica para los Negocios",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510016"
+    ]
+  },
+  {
+    "code": "510017",
+    "name": "Matemática Aplicada a los Negocios II",
+    "cycle": 2,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "510016"
+    ]
+  },
+  {
+    "code": "520002",
+    "name": "Estadística Empresarial I",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6502"
+    ]
+  },
+  {
+    "code": "4123",
+    "name": "Contabilidad General",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "510017"
+    ]
+  },
+  {
+    "code": "520500",
+    "name": "Antropología del Consumidor",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510010"
+    ]
+  },
+  {
+    "code": "520003",
+    "name": "Introducción alas Finanzas",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510017"
+    ]
+  },
+  {
+    "code": "3232",
+    "name": "Matemática para la Gestión De Negocios",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "510017"
+    ]
+  },
+  {
+    "code": "520004",
+    "name": "Herramientas Informáticas para la Gestión I",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6510"
+    ]
+  },
+  {
+    "code": "4384",
+    "name": "Costos yPresupuestos",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "4123"
+    ]
+  },
+  {
+    "code": "520518",
+    "name": "Sociología del Consumidor",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520500"
+    ]
+  },
+  {
+    "code": "520519",
+    "name": "Procesos de Marketing",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520500"
+    ]
+  },
+  {
+    "code": "520006",
+    "name": "Estadística Empresarial II",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520002"
+    ]
+  },
+  {
+    "code": "520520",
+    "name": "Administración Empresarial yMarketing",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6510"
+    ]
+  },
+  {
+    "code": "3326",
+    "name": "Microeconomía / Microeconomics",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6510"
+    ]
+  },
+  {
+    "code": "520007",
+    "name": "Herramientas Informáticas Para La Gestión II",
+    "cycle": 4,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520004"
+    ]
+  },
+  {
+    "code": "520501",
+    "name": "Estadística Aplicada al Marketing",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520006"
+    ]
+  },
+  {
+    "code": "520521",
+    "name": "Consumidor Y Experiencia Del Cliente / Customer Experience",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520518"
+    ]
+  },
+  {
+    "code": "4125",
+    "name": "Elaboración de Estados Financieros",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "4384",
+      "520003"
+    ]
+  },
+  {
+    "code": "520522",
+    "name": "Administración de Canales de Distribución",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520519"
+    ]
+  },
+  {
+    "code": "2443",
+    "name": "Gestión de Producto yMarca",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520519"
+    ]
+  },
+  {
+    "code": "3325",
+    "name": "Macroeconomía / Macroeconomics",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "3326"
+    ]
+  },
+  {
+    "code": "520523",
+    "name": "Política yFijación de Precios",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "3325"
+    ]
+  },
+  {
+    "code": "2454",
+    "name": "Operaciones Logísticas de Marketing",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520522"
+    ]
+  },
+  {
+    "code": "2333",
+    "name": "Investigación Cuantitativa de Mercados",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520501"
+    ]
+  },
+  {
+    "code": "520524",
+    "name": "Publicidad y Medios",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "2443"
+    ]
+  },
+  {
+    "code": "520503",
+    "name": "Branding",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "2443"
+    ]
+  },
+  {
+    "code": "2332",
+    "name": "Investigación Cualitativa de Mercados",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520521"
+    ]
+  },
+  {
+    "code": "520525",
+    "name": "Ciencia de Datos Aplicado al Marketing",
+    "cycle": 6,
+    "credits": 2,
+    "type": "O",
+    "prereqs": [
+      "520501"
+    ]
+  },
+  {
+    "code": "520526",
+    "name": "Dirección Estratégica de Marketing",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "2333"
+    ]
+  },
+  {
+    "code": "2450",
+    "name": "Finanzas para Marketing",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "4125"
+    ]
+  },
+  {
+    "code": "2460",
+    "name": "Marketing Social",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "2333"
+    ]
+  },
+  {
+    "code": "2455",
+    "name": "Comunicación eImagen Corporativa",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520524"
+    ]
+  },
+  {
+    "code": "520527",
+    "name": "Transformación Digital yMarketing",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520524"
+    ]
+  },
+  {
+    "code": "520528",
+    "name": "Endomarketing yGestión de Personas",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520520"
+    ]
+  },
+  {
+    "code": "2343",
+    "name": "Neuromarketing",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "2333"
+    ]
+  },
+  {
+    "code": "4164",
+    "name": "Promoción yMarketing BTL",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520523"
+    ]
+  },
+  {
+    "code": "520504",
+    "name": "Diseño de la Propuesta de Valor",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "2443"
+    ]
+  },
+  {
+    "code": "520529",
+    "name": "Métricas de Marketing",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520523"
+    ]
+  },
+  {
+    "code": "520530",
+    "name": "Metodologías Agiles en Marketing",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520004"
+    ]
+  },
+  {
+    "code": "2419",
+    "name": "Gerencia de Ventas",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "2454"
+    ]
+  },
+  {
+    "code": "520060",
+    "name": "Ética y Sostenibilidad Empresarial / Ethics And Business Sustainability",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520528"
+    ]
+  },
+  {
+    "code": "4165",
+    "name": "Herramientas Estratégicas de Negocios y Marketing",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520526"
+    ]
+  },
+  {
+    "code": "2336",
+    "name": "Métodos yTécnicas de Evaluación De Proyectos",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "2450"
+    ]
+  },
+  {
+    "code": "520506",
+    "name": "E-Commerce",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520527"
+    ]
+  },
+  {
+    "code": "3161",
+    "name": "Inteligencia Comercial",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520526"
+    ]
+  },
+  {
+    "code": "2475",
+    "name": "Taller de Investigación de Mercados",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "2333"
+    ]
+  },
+  {
+    "code": "520509",
+    "name": "Marketing Mobile",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520527"
+    ]
+  },
+  {
+    "code": "520510",
+    "name": "Simulación de Decisiones de Marketing",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520526"
+    ]
+  },
+  {
+    "code": "4166",
+    "name": "Gerencia de Marketing Deportivo",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520503"
+    ]
+  },
+  {
+    "code": "2338",
+    "name": "Trade Marketing yMerchandising",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "2419"
+    ]
+  },
+  {
+    "code": "520507",
+    "name": "Marketing de Servicios",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "2460"
+    ]
+  },
+  {
+    "code": "520512",
+    "name": "Seminario de Investigación en Marketing I",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "4165"
+    ]
+  },
+  {
+    "code": "520513",
+    "name": "Analíticade Datos",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520527"
+    ]
+  },
+  {
+    "code": "2457",
+    "name": "Negociación Comercial",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "2455"
+    ]
+  },
+  {
+    "code": "520514",
+    "name": "Marketing Personal",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "2460"
+    ]
+  },
+  {
+    "code": "520515",
+    "name": "Taller de In Bound Marketing",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520527"
+    ]
+  },
+  {
+    "code": "2340",
+    "name": "Marketing de Retailers",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "4165"
+    ]
+  },
+  {
+    "code": "520531",
+    "name": "Marketing yVentas B2b",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520503"
+    ]
+  },
+  {
+    "code": "520532",
+    "name": "Emprendimientos de Marketing 5.0",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520506"
+    ]
+  },
+  {
+    "code": "520074",
+    "name": "Seguridad, Salud Ocupacional y Bienestar Organizacional",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520528"
+    ]
+  },
+  {
+    "code": "520516",
+    "name": "Seminario de Investigación en Marketing II",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520512"
+    ]
+  },
+  {
+    "code": "520534",
+    "name": "Estrategias de Marketing Internacional",
+    "cycle": 10,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "2338"
+    ]
+  },
+  {
+    "code": "520535",
+    "name": "Estrategia de Relacionamiento yFidelización",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "4165"
+    ]
+  },
+  {
+    "code": "520511",
+    "name": "Plan de Marketing",
+    "cycle": 10,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "2336"
+    ]
+  },
+  {
+    "code": "520517",
+    "name": "Planeamiento EstratégicoPublicitario",
+    "cycle": 10,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520524"
+    ]
+  },
+  {
+    "code": "2341",
+    "name": "Marketing de Centros Comerciales e Hipermercados",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "2419"
+    ]
+  },
+  {
+    "code": "2342",
+    "name": "Marketing En La Base De La Pirámide",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "2336"
+    ]
+  },
+  {
+    "code": "520533",
+    "name": "Patrocinio De Marcas Y Sponsoring",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520503"
+    ]
+  }
+]

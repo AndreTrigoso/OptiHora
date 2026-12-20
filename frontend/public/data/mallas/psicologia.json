@@ -1,0 +1,788 @@
+[
+  {
+    "code": "510003",
+    "name": "Lenguaje y Comunicación I",
+    "cycle": 1,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510006",
+    "name": "Procesos Psicológicos",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510007",
+    "name": "Ética Ciudadana",
+    "cycle": 1,
+    "credits": 2,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6508",
+    "name": "Metodologías de Investigación",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510008",
+    "name": "Historia Económica Nacional Contemporánea",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510009",
+    "name": "Lógica y Análisis Cuantitativo",
+    "cycle": 1,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6511",
+    "name": "Lenguaje y Comunicación II",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "510010",
+    "name": "Filosofía Aplicada",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6510",
+    "name": "Economía y Empresa",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510011",
+    "name": "Introducción al Comercio Internacional",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510012",
+    "name": "Apreciación Literaria",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "510013",
+    "name": "Historia General del Arte",
+    "cycle": 2,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "510006"
+    ]
+  },
+  {
+    "code": "500009",
+    "name": "Realidad Nacional",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6510"
+    ]
+  },
+  {
+    "code": "500010",
+    "name": "Redacción Científica",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6511"
+    ]
+  },
+  {
+    "code": "6385",
+    "name": "Conducta Social",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6386",
+    "name": "Procesos Cognitivos Básicos",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6248",
+    "name": "Filosofía de la Ciencia",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510010"
+    ]
+  },
+  {
+    "code": "6387",
+    "name": "Psicobiología Humana I",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6388",
+    "name": "Procesos Cognitivos Superiores",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6386"
+    ]
+  },
+  {
+    "code": "6392",
+    "name": "Desarrollo Humano I",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6386"
+    ]
+  },
+  {
+    "code": "6150",
+    "name": "Psicología de la Personalidad",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6387"
+    ]
+  },
+  {
+    "code": "6389",
+    "name": "Psicobiología Humana II",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6387"
+    ]
+  },
+  {
+    "code": "6390",
+    "name": "Sexualidad Humana",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6387"
+    ]
+  },
+  {
+    "code": "6391",
+    "name": "Historia y Sistemas Psicológicos",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6248"
+    ]
+  },
+  {
+    "code": "6156",
+    "name": "Psicología del Aprendizaje",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6388"
+    ]
+  },
+  {
+    "code": "6393",
+    "name": "Desarollo Humano II",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6392"
+    ]
+  },
+  {
+    "code": "6394",
+    "name": "Estadística Aplicada a la Psicología",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6031",
+    "name": "Técnicas de Entrevista y Observación",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6150"
+    ]
+  },
+  {
+    "code": "6258",
+    "name": "Psicología de la Salud",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6385"
+    ]
+  },
+  {
+    "code": "6395",
+    "name": "Técnicas de Grupos",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6385"
+    ]
+  },
+  {
+    "code": "6397",
+    "name": "Evaluación Psicométrica de Procesos Cognitivos",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6031"
+    ]
+  },
+  {
+    "code": "6398",
+    "name": "Metodología de la Investigación Cuantitativa",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6394"
+    ]
+  },
+  {
+    "code": "6285",
+    "name": "Psicopatología",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6150",
+      "6258"
+    ]
+  },
+  {
+    "code": "6292",
+    "name": "Comportamiento Organizacional I",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6395",
+      "6390"
+    ]
+  },
+  {
+    "code": "6138",
+    "name": "Epistemología de la Psicología",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6391"
+    ]
+  },
+  {
+    "code": "6399",
+    "name": "Psicología del Deporte",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "6395"
+    ]
+  },
+  {
+    "code": "500001",
+    "name": "Introducción a la Neurociencia",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "500002",
+    "name": "Introducción a la Psicología Forense",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "6022",
+    "name": "Desarrollo de Habilidades Sociales",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "6400",
+    "name": "Psicología Educativa",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6156"
+    ]
+  },
+  {
+    "code": "6401",
+    "name": "Evaluación Psicométrica de la Personalidad",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6397"
+    ]
+  },
+  {
+    "code": "6402",
+    "name": "Metodología de la Investigación Cualitativa",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6398"
+    ]
+  },
+  {
+    "code": "6403",
+    "name": "Evaluación Proyectiva de la Personalidad",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6285"
+    ]
+  },
+  {
+    "code": "6293",
+    "name": "Comportamiento Organizacional II",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6292"
+    ]
+  },
+  {
+    "code": "6434",
+    "name": "Psicopatología y Psicofarmacología Aplicadas",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "6285"
+    ]
+  },
+  {
+    "code": "6404",
+    "name": "Gestión por Competencias",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "6292"
+    ]
+  },
+  {
+    "code": "6396",
+    "name": "Liderazgo",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "500003",
+    "name": "Teoría del Entrenamiento y Bases Biológicas del Deporte",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "6405",
+    "name": "Evaluación Psicopedagógica",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6400"
+    ]
+  },
+  {
+    "code": "6406",
+    "name": "Diseño y Construcción de Instrumentos Psicológicos",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6401"
+    ]
+  },
+  {
+    "code": "6407",
+    "name": "Introducción a la Psicoterapia I",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6403"
+    ]
+  },
+  {
+    "code": "6409",
+    "name": "Psicología Comunitaria",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6410",
+    "name": "Procesos de Recursos Humanos y Ciclo de Vida del Colaborador",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6293"
+    ]
+  },
+  {
+    "code": "6411",
+    "name": "Programas de Prevención de Conductas de Riesgo en Ambientes Educativos",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "6400"
+    ]
+  },
+  {
+    "code": "6412",
+    "name": "Problemas de Aprendizaje",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "6400"
+    ]
+  },
+  {
+    "code": "6414",
+    "name": "Reclutamiento y Selección del Talento",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "6293"
+    ]
+  },
+  {
+    "code": "500004",
+    "name": "Aplicaciones de la Psicología del Deporte en Contextos Diversos",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "520074",
+    "name": "Seguridad, Salud Ocupacional y Bienestar Organizacional",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "6416",
+    "name": "Psicología Instruccional",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6405"
+    ]
+  },
+  {
+    "code": "6343",
+    "name": "Diagnóstico e Informe Psicológico",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6417",
+    "name": "Introducción a la Psicoterapia II",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6407"
+    ]
+  },
+  {
+    "code": "6418",
+    "name": "Estrategias y Programas de Intervención en Problemas Psicosociales",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6409"
+    ]
+  },
+  {
+    "code": "6419",
+    "name": "Capacitación y Desarrollo del Talento",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6410"
+    ]
+  },
+  {
+    "code": "6420",
+    "name": "Modificación de Conducta en el Aula",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "6400"
+    ]
+  },
+  {
+    "code": "6421",
+    "name": "Psicología Forense",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "6285"
+    ]
+  },
+  {
+    "code": "6422",
+    "name": "Evaluación de Desempeño",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "6423",
+    "name": "Orientación Vocacional y Ocupacional",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6416"
+    ]
+  },
+  {
+    "code": "6424",
+    "name": "Psicología de la Excepcionalidad",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6343"
+    ]
+  },
+  {
+    "code": "6208",
+    "name": "Ética Profesional",
+    "cycle": 10,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6138"
+    ]
+  },
+  {
+    "code": "6297",
+    "name": "Diseño y Evaluación de Proyectos",
+    "cycle": 10,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6406"
+    ]
+  },
+  {
+    "code": "6294",
+    "name": "Consejería Psicológica",
+    "cycle": 10,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6343"
+    ]
+  },
+  {
+    "code": "6426",
+    "name": "Diagnóstico de Cultura y Clima Organizacional",
+    "cycle": 10,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6419"
+    ]
+  },
+  {
+    "code": "6425",
+    "name": "Evaluación Clínica de Niños y Adolescentes",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "6343"
+    ]
+  },
+  {
+    "code": "6427",
+    "name": "Desarrollo Organizacional",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "6419"
+    ]
+  },
+  {
+    "code": "500005",
+    "name": "Neurociencia del Comportamiento Organizacional: Implicaciones y Aplicaciones",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "6428",
+    "name": "Seminario de Investigación I",
+    "cycle": 11,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6297"
+    ]
+  },
+  {
+    "code": "6429",
+    "name": "Internado I",
+    "cycle": 11,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 213
+  },
+  {
+    "code": "6430",
+    "name": "Temas Actuales en Psicología I",
+    "cycle": 11,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 213
+  },
+  {
+    "code": "500006",
+    "name": "Investigación e Intervención Desde las Neurociencias Aplicadas",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "6431",
+    "name": "Seminario de Investigación II",
+    "cycle": 12,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6428"
+    ]
+  },
+  {
+    "code": "6432",
+    "name": "Internado II",
+    "cycle": 12,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6429"
+    ]
+  },
+  {
+    "code": "6433",
+    "name": "Temas Actuales en Psicología II",
+    "cycle": 12,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6430"
+    ]
+  },
+  {
+    "code": "500007",
+    "name": "Intervención Psicológica en el Deporte",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "500008",
+    "name": "Intervención Psicológica Forense",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  }
+]

@@ -1,0 +1,787 @@
+[
+  {
+    "code": "510003",
+    "name": "Lenguaje y Comunicación I",
+    "cycle": 1,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510007",
+    "name": "Ética Ciudadana",
+    "cycle": 1,
+    "credits": 2,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510016",
+    "name": "Matemática Aplicada a los Negocios I",
+    "cycle": 1,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510006",
+    "name": "Procesos Psicológicos",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6508",
+    "name": "Metodologías de Investigación",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510008",
+    "name": "Historia Económica Nacional Contemporánea",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510010",
+    "name": "Filosofía Aplicada",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6511",
+    "name": "Lenguaje y Comunicación II",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "6510",
+    "name": "Economía y Empresa",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510011",
+    "name": "Introducción al Comercio Internacional",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6502",
+    "name": "Estadística Básica para los Negocios",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510016"
+    ]
+  },
+  {
+    "code": "510017",
+    "name": "Matemática Aplicada a los Negocios II",
+    "cycle": 2,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "510016"
+    ]
+  },
+  {
+    "code": "520086",
+    "name": "Matemática Empresarial / Business Mathematics",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "510017"
+    ]
+  },
+  {
+    "code": "520087",
+    "name": "Herramientas Digitales para la Gestión / Digital Tools for Management",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6510"
+    ]
+  },
+  {
+    "code": "520030",
+    "name": "Fundamentos de Administración / Management Fundamentals",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6510"
+    ]
+  },
+  {
+    "code": "520088",
+    "name": "Estadística para la Gestión Empresarial I / Statistics for Business Management I",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6502"
+    ]
+  },
+  {
+    "code": "520089",
+    "name": "Contabilidad General / General Accounting",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "510017"
+    ]
+  },
+  {
+    "code": "520090",
+    "name": "Análisis Económico / Economic Analysis",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6510"
+    ]
+  },
+  {
+    "code": "520032",
+    "name": "Planeamiento Estratégico I / Strategic Planning I",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520030"
+    ]
+  },
+  {
+    "code": "520091",
+    "name": "Introducción al Marketing y a la Gestión Comercial / Introduction to Marketing and Commercial Management",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6510"
+    ]
+  },
+  {
+    "code": "520092",
+    "name": "Herramientas Analíticas para la Gestión / Analytical Tools for Management",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520087"
+    ]
+  },
+  {
+    "code": "520093",
+    "name": "Gestión Legal Empresarial / Business Law",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520090"
+    ]
+  },
+  {
+    "code": "520094",
+    "name": "Estadística para la Gestión Empresarial II / Statistics for Business Management II",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520088"
+    ]
+  },
+  {
+    "code": "520095",
+    "name": "Costos y Presupuestos / Cost Accounting and Budgeting",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520089"
+    ]
+  },
+  {
+    "code": "520096",
+    "name": "Taller de Inteligencia Artificial para la Gestión / Artificial Intelligence for Management Workshop",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520092"
+    ]
+  },
+  {
+    "code": "520039",
+    "name": "Marketing Estratégico / Strategic Marketing",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520091"
+    ]
+  },
+  {
+    "code": "520097",
+    "name": "Introducción a las Finanzas / Introduction to Finance",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520095"
+    ]
+  },
+  {
+    "code": "520098",
+    "name": "Ética y Sostenibilidad Empresarial / Ethics and Business Sustainability",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520032"
+    ]
+  },
+  {
+    "code": "520099",
+    "name": "Diseño Organizacional y Agilidad Empresarial / Organizational Design and Business Agility",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520032"
+    ]
+  },
+  {
+    "code": "520043",
+    "name": "Administración de Operaciones / Operations Management",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520086"
+    ]
+  },
+  {
+    "code": "520040",
+    "name": "Planeamiento Estratégico II / Strategic Planning II",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520099"
+    ]
+  },
+  {
+    "code": "520046",
+    "name": "Logística y Comercio Internacional / Logistics and International Trade",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520043"
+    ]
+  },
+  {
+    "code": "520100",
+    "name": "Legislación Laboral / Labor Law",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520099"
+    ]
+  },
+  {
+    "code": "520042",
+    "name": "Investigación y Análisis de Mercado / Market Research and Analysis",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520094",
+      "520039"
+    ]
+  },
+  {
+    "code": "520101",
+    "name": "Inteligencia de Negocios / Business Intelligence",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520096"
+    ]
+  },
+  {
+    "code": "2487",
+    "name": "Análisis de la Información Financiera / Financial Information Analysis",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520097"
+    ]
+  },
+  {
+    "code": "520102",
+    "name": "Gerencia de la Transformación Digital / Digital Transformation Management",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520101"
+    ]
+  },
+  {
+    "code": "520103",
+    "name": "Taller de Innovación y Creatividad Empresarial / Innovation and Business Creativity Workshop",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520040"
+    ]
+  },
+  {
+    "code": "520047",
+    "name": "Gestión Financiera / Financial Management",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "2487"
+    ]
+  },
+  {
+    "code": "520037",
+    "name": "Gestión de Personas / People Management",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520100"
+    ]
+  },
+  {
+    "code": "520059",
+    "name": "Gestión de la Cadena de Suministro / Supply Chain Management",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520046"
+    ]
+  },
+  {
+    "code": "520050",
+    "name": "Gestión Comercial / Commercial Management",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520042"
+    ]
+  },
+  {
+    "code": "520104",
+    "name": "Gestión de Empresas Familiares / Family Business Management",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520098"
+    ]
+  },
+  {
+    "code": "520105",
+    "name": "Sistemas Integrados de Gestión / Integrated Management Systems",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520040"
+    ]
+  },
+  {
+    "code": "520106",
+    "name": "Gestión Ambiental / Environmental Management",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520040"
+    ]
+  },
+  {
+    "code": "520107",
+    "name": "Finanzas Personales y Nuevos Negocios / Personal Finance and New Business",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "2487"
+    ]
+  },
+  {
+    "code": "520108",
+    "name": "Branding Estratégico / Strategic Branding",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520039"
+    ]
+  },
+  {
+    "code": "520109",
+    "name": "Taller de Marketing Digital / Digital Marketing Workshop",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520039"
+    ]
+  },
+  {
+    "code": "520110",
+    "name": "Taller de Investigación Empresarial / Business Research Workshop",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520042",
+      "520040"
+    ]
+  },
+  {
+    "code": "520111",
+    "name": "Taller de Emprendimiento y Creación de Negocios / Entrepreneurship and Business Creation Workshop",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520103",
+      "520047"
+    ]
+  },
+  {
+    "code": "520112",
+    "name": "Gestión de Mercados Financieros / Financial Markets Management",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520047"
+    ]
+  },
+  {
+    "code": "520069",
+    "name": "Gerencia de Operaciones / Applied Operations Management",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520059"
+    ]
+  },
+  {
+    "code": "520041",
+    "name": "Comportamiento Organizacional / Organizational Behavior",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520037"
+    ]
+  },
+  {
+    "code": "520113",
+    "name": "Fundamentos de la Gestión Turística / Tourism Management Fundamentals",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520099"
+    ]
+  },
+  {
+    "code": "520114",
+    "name": "Gerencia de Activos Financieros / Financial Asset Management",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520047"
+    ]
+  },
+  {
+    "code": "520115",
+    "name": "Gestión del Talento Multicultural / Multicultural Talent Management",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520037"
+    ]
+  },
+  {
+    "code": "520116",
+    "name": "People Analytics e Inteligencia Artificial para la Gestión del Talento / People Analytics and Artificial Intelligence for Talent Management",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520037"
+    ]
+  },
+  {
+    "code": "520117",
+    "name": "Seguridad, Salud Ocupacional y Bienestar Organizacional / Occupational Safety, Health and Organizational Well-being",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520037"
+    ]
+  },
+  {
+    "code": "520118",
+    "name": "C.r.m. y Fidelización del Cliente / CRM and Customer Loyalty Management",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520042"
+    ]
+  },
+  {
+    "code": "520121",
+    "name": "E.r.p. para la Gestión Empresarial / ERP for Business Management",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520102"
+    ]
+  },
+  {
+    "code": "520122",
+    "name": "Gestión de la Ciberseguridad y Gobierno de Datos / Cybersecurity and Data Governance Management",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520102"
+    ]
+  },
+  {
+    "code": "520123",
+    "name": "Gestión de Startups / Startup Management",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520111"
+    ]
+  },
+  {
+    "code": "520124",
+    "name": "Juego de Negocios / Business Simulation",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520111"
+    ]
+  },
+  {
+    "code": "520125",
+    "name": "Gestión de Riesgos y Seguros / Risk and Insurance Management",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520112"
+    ]
+  },
+  {
+    "code": "520126",
+    "name": "Herramientas Informáticas para la Gestión Financiera / Information Technology Tools for Financial Management",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520112"
+    ]
+  },
+  {
+    "code": "520127",
+    "name": "Estrategias de Inversión I / Investment Strategies I",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520112"
+    ]
+  },
+  {
+    "code": "520128",
+    "name": "Trade y Retail Marketing / Trade and Retail Marketing",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520050"
+    ]
+  },
+  {
+    "code": "520129",
+    "name": "Marketing B2B / B2B Marketing",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520050"
+    ]
+  },
+  {
+    "code": "520130",
+    "name": "Tableros de Control y Gestión de K.p.i. / Dashboard and K.p.i. Management",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "520131",
+    "name": "Seminario de Investigación en Administración II / Management Research Seminar II",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "520070",
+    "name": "Gerencia Financiera / Applied Financial Management",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520112"
+    ]
+  },
+  {
+    "code": "520077",
+    "name": "Gerencia de Personas / H.r. Strategic Management",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "520132",
+    "name": "Analítica de Negocios / Business Analytics",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520101"
+    ]
+  },
+  {
+    "code": "520133",
+    "name": "Gestión del Servicio / Service Management",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520059"
+    ]
+  },
+  {
+    "code": "520134",
+    "name": "Modelos de Optimización Logística / Logistics Optimization Models",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520059"
+    ]
+  },
+  {
+    "code": "520135",
+    "name": "Gerencia de Proyectos / Project Management",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520059"
+    ]
+  },
+  {
+    "code": "520136",
+    "name": "Gobierno Corporativo y Compliance / Corporate Governance and Compliance",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "520137",
+    "name": "Estrategias de Inversión II / Investment Strategies II",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520127"
+    ]
+  },
+  {
+    "code": "520138",
+    "name": "Coaching, Mindfulness e Inteligencia Emocional / Coaching, Mindfulness and Emotional Intelligence",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "520139",
+    "name": "Marca Personal y Gestión de Carrera / Personal Branding and Career Management",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520041"
+    ]
+  },
+  {
+    "code": "520140",
+    "name": "Resolución de Conflictos y Negociación / Conflict Resolution and Negotiation",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520041"
+    ]
+  }
+]

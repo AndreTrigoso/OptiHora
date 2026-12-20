@@ -1,0 +1,1148 @@
+[
+  {
+    "code": "510003",
+    "name": "Lenguaje y Comunicación I",
+    "cycle": 1,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510006",
+    "name": "Procesos Psicológicos",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510007",
+    "name": "Ética Ciudadana",
+    "cycle": 1,
+    "credits": 2,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6508",
+    "name": "Metodologías de Investigación",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510008",
+    "name": "Historia Económica Nacional Contemporánea",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510009",
+    "name": "Lógica y Análisis Cuantitativo",
+    "cycle": 1,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6511",
+    "name": "Lenguaje y Comunicación II",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "510010",
+    "name": "Filosofía Aplicada",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6510",
+    "name": "Economía y Empresa",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510011",
+    "name": "Introducción al Comercio Internacional",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510012",
+    "name": "Apreciación Literaria",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "510013",
+    "name": "Historia General del Arte",
+    "cycle": 2,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "510006"
+    ]
+  },
+  {
+    "code": "550001",
+    "name": "Storytelling",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6511"
+    ]
+  },
+  {
+    "code": "550053",
+    "name": "Gamificación",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "8067",
+    "name": "Fundamentos de la Comunicación",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510008"
+    ]
+  },
+  {
+    "code": "8891",
+    "name": "Estéticas Contemporáneas",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510013"
+    ]
+  },
+  {
+    "code": "8284",
+    "name": "Lenguaje Gráfico",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "8283",
+    "name": "Lenguaje Audiovisual",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "550054",
+    "name": "Fundamentos de Publicidad Ymarketing",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "550003",
+    "name": "Bases de la Información",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "550001"
+    ]
+  },
+  {
+    "code": "550004",
+    "name": "Comunicación Ydesarrollo",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "8067"
+    ]
+  },
+  {
+    "code": "550055",
+    "name": "Técnicas Fotográficas",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "8284"
+    ]
+  },
+  {
+    "code": "550052",
+    "name": "Comunicación Yempresa",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "8067"
+    ]
+  },
+  {
+    "code": "8335",
+    "name": "Técnicas Audiovisuales",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "8123",
+    "name": "Comportamiento del Consumidor",
+    "cycle": 4,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550054"
+    ]
+  },
+  {
+    "code": "550007",
+    "name": "Producción Informativa",
+    "cycle": 4,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550001"
+    ]
+  },
+  {
+    "code": "550056",
+    "name": "Marca Personal Yliderazgo",
+    "cycle": 4,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8067"
+    ]
+  },
+  {
+    "code": "550057",
+    "name": "Taller de Actuación",
+    "cycle": 4,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "550009",
+    "name": "Musicalización",
+    "cycle": 4,
+    "credits": 3,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "550010",
+    "name": "Sociedad Ycomunicación",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "8067"
+    ]
+  },
+  {
+    "code": "550086",
+    "name": "Narrativa Audiovisual",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "550001"
+    ]
+  },
+  {
+    "code": "550058",
+    "name": "Técnicas de Audio",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "8335"
+    ]
+  },
+  {
+    "code": "8896",
+    "name": "Técnicas de Diseño",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "8284"
+    ]
+  },
+  {
+    "code": "8108",
+    "name": "Géneros Audiovisuales",
+    "cycle": 5,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8283"
+    ]
+  },
+  {
+    "code": "8202",
+    "name": "Estrategias de Marketing",
+    "cycle": 5,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550054"
+    ]
+  },
+  {
+    "code": "550059",
+    "name": "Posproducción Audiovisual",
+    "cycle": 5,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "8335"
+    ]
+  },
+  {
+    "code": "8897",
+    "name": "Publicidad Ypromoción",
+    "cycle": 5,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550054"
+    ]
+  },
+  {
+    "code": "8898",
+    "name": "Medios Yopinión Pública",
+    "cycle": 5,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550003"
+    ]
+  },
+  {
+    "code": "550011",
+    "name": "Identidad Ycultura Corporativa",
+    "cycle": 5,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550052"
+    ]
+  },
+  {
+    "code": "550012",
+    "name": "Diagnóstico de la Comunicación",
+    "cycle": 5,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550004"
+    ]
+  },
+  {
+    "code": "550060",
+    "name": "Medios Ydesarrollo",
+    "cycle": 5,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550004"
+    ]
+  },
+  {
+    "code": "550061",
+    "name": "Periodismo Transmedia",
+    "cycle": 5,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550003"
+    ]
+  },
+  {
+    "code": "550062",
+    "name": "Técnicas de Animación",
+    "cycle": 5,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8284"
+    ]
+  },
+  {
+    "code": "550063",
+    "name": "Dirección de Artes Visuales",
+    "cycle": 5,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8891"
+    ]
+  },
+  {
+    "code": "550017",
+    "name": "Taller de Fotografía",
+    "cycle": 5,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "550055"
+    ]
+  },
+  {
+    "code": "550064",
+    "name": "Diseño Yproducción de Arte",
+    "cycle": 5,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8891"
+    ]
+  },
+  {
+    "code": "550018",
+    "name": "Técnicas de Investigación",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "550010"
+    ]
+  },
+  {
+    "code": "8336",
+    "name": "Taller de Video",
+    "cycle": 6,
+    "credits": 6,
+    "type": "O",
+    "prereqs": [
+      "8335",
+      "550086"
+    ]
+  },
+  {
+    "code": "550065",
+    "name": "Comunicación Yexperiencia de Usuario",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "8896"
+    ]
+  },
+  {
+    "code": "8069",
+    "name": "Historia Yestética del Cine",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8283"
+    ]
+  },
+  {
+    "code": "550087",
+    "name": "Creatividad Publicitaria",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550054"
+    ]
+  },
+  {
+    "code": "8345",
+    "name": "Estrategia de Medios",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8897"
+    ]
+  },
+  {
+    "code": "550066",
+    "name": "Crónicas Yentrevistas",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550007"
+    ]
+  },
+  {
+    "code": "8958",
+    "name": "Planeamiento Estratégico de la Comunicación",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550054"
+    ]
+  },
+  {
+    "code": "550019",
+    "name": "Sostenibilidad Yresponsabilidad Social",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550052"
+    ]
+  },
+  {
+    "code": "550067",
+    "name": "Técnicas para Reportajes",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550007"
+    ]
+  },
+  {
+    "code": "550021",
+    "name": "Gestión de Contenidos Audiovisuales",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8335"
+    ]
+  },
+  {
+    "code": "550068",
+    "name": "Gestión de Proyectos de Videojuegos",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550053"
+    ]
+  },
+  {
+    "code": "550022",
+    "name": "Diseño Sonoro",
+    "cycle": 6,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "550058"
+    ]
+  },
+  {
+    "code": "550088",
+    "name": "Motion Graphics",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8896"
+    ]
+  },
+  {
+    "code": "550069",
+    "name": "Diseño Visual",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8896"
+    ]
+  },
+  {
+    "code": "550070",
+    "name": "Colorización Yefectos en Posproducción",
+    "cycle": 6,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "550059"
+    ]
+  },
+  {
+    "code": "8091",
+    "name": "Procesos Interculturales",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "550010"
+    ]
+  },
+  {
+    "code": "8200",
+    "name": "Comunicación Política",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "550010"
+    ]
+  },
+  {
+    "code": "8269",
+    "name": "Educación Ycomunicación",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "550010"
+    ]
+  },
+  {
+    "code": "8972",
+    "name": "Semiótica Narrativa",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "550086"
+    ]
+  },
+  {
+    "code": "8054",
+    "name": "Taller de Televisión",
+    "cycle": 7,
+    "credits": 6,
+    "type": "E",
+    "prereqs": [
+      "550086"
+    ]
+  },
+  {
+    "code": "8263",
+    "name": "Dirección de Actores",
+    "cycle": 7,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "550086"
+    ]
+  },
+  {
+    "code": "8351",
+    "name": "Periodismo de Investigación",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550003"
+    ]
+  },
+  {
+    "code": "8975",
+    "name": "Gerencia de Marca",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8202"
+    ]
+  },
+  {
+    "code": "8977",
+    "name": "Comunicación Interna",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550011"
+    ]
+  },
+  {
+    "code": "550071",
+    "name": "Estrategias en Ecosistemas Digitales",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550054",
+      "550004"
+    ]
+  },
+  {
+    "code": "550027",
+    "name": "Creatividad para el Desarrollo",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550054"
+    ]
+  },
+  {
+    "code": "550028",
+    "name": "Fotografía Documental Yperiodística",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550003",
+      "550055"
+    ]
+  },
+  {
+    "code": "550072",
+    "name": "Modelado Yanimación 3D",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8896"
+    ]
+  },
+  {
+    "code": "550029",
+    "name": "Narrativa Gráfica",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550001"
+    ]
+  },
+  {
+    "code": "550073",
+    "name": "Podcasting",
+    "cycle": 7,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "8896",
+      "550058"
+    ]
+  },
+  {
+    "code": "8426",
+    "name": "Gestión Empresarial",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "550018"
+    ]
+  },
+  {
+    "code": "550091",
+    "name": "Trabajo de Investigación I",
+    "cycle": 8,
+    "credits": 5,
+    "type": "E",
+    "prereqs": [
+      "550018"
+    ]
+  },
+  {
+    "code": "550092",
+    "name": "Trabajo Profesional I",
+    "cycle": 8,
+    "credits": 5,
+    "type": "E",
+    "prereqs": [
+      "550018"
+    ]
+  },
+  {
+    "code": "550085",
+    "name": "Semiótica de las Prácticas",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8972"
+    ]
+  },
+  {
+    "code": "8059",
+    "name": "Producción Yrealización Publicitaria",
+    "cycle": 8,
+    "credits": 6,
+    "type": "E",
+    "prereqs": [
+      "8336"
+    ]
+  },
+  {
+    "code": "8292",
+    "name": "Planeamiento Publicitario",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8897"
+    ]
+  },
+  {
+    "code": "8349",
+    "name": "Imagen Corporativa Yreputación",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550011"
+    ]
+  },
+  {
+    "code": "550074",
+    "name": "Creatividad Einnovación Empresarial",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550052"
+    ]
+  },
+  {
+    "code": "8348",
+    "name": "Marketing Social",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550004"
+    ]
+  },
+  {
+    "code": "550035",
+    "name": "Diseño de Proyectos de Desarrollo",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550004"
+    ]
+  },
+  {
+    "code": "550075",
+    "name": "Periodismo de Datos",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550003"
+    ]
+  },
+  {
+    "code": "550089",
+    "name": "Diseño Editorial",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8896"
+    ]
+  },
+  {
+    "code": "550090",
+    "name": "Diseño de Videojuegos",
+    "cycle": 8,
+    "credits": 5,
+    "type": "E",
+    "prereqs": [
+      "550053"
+    ]
+  },
+  {
+    "code": "550039",
+    "name": "Narrativa Transmedia",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8336"
+    ]
+  },
+  {
+    "code": "550076",
+    "name": "Taller de Guion",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8336"
+    ]
+  },
+  {
+    "code": "550040",
+    "name": "Dirección de Fotografía",
+    "cycle": 8,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "550055",
+      "8336"
+    ]
+  },
+  {
+    "code": "8342",
+    "name": "Legislación Yética Profesional",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "8200"
+    ]
+  },
+  {
+    "code": "8001",
+    "name": "Taller de Documental",
+    "cycle": 9,
+    "credits": 6,
+    "type": "E",
+    "prereqs": [
+      "8336"
+    ]
+  },
+  {
+    "code": "8324",
+    "name": "Auditoría en Comunicación",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550011"
+    ]
+  },
+  {
+    "code": "8326",
+    "name": "Cine Peruano Ylatinoamericano",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8283"
+    ]
+  },
+  {
+    "code": "8328",
+    "name": "Taller de Campañas Sociales",
+    "cycle": 9,
+    "credits": 6,
+    "type": "E",
+    "prereqs": [
+      "550004",
+      "8336"
+    ]
+  },
+  {
+    "code": "550093",
+    "name": "Comunicaciones de Marketing Digital",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8202"
+    ]
+  },
+  {
+    "code": "550077",
+    "name": "Gerencia de Comunicación Corporativa",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550011"
+    ]
+  },
+  {
+    "code": "550078",
+    "name": "Periodismo Deportivo",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "550003"
+    ]
+  },
+  {
+    "code": "8343",
+    "name": "Taller Transmedia",
+    "cycle": 9,
+    "credits": 6,
+    "type": "E",
+    "prereqs": [
+      "8336"
+    ]
+  },
+  {
+    "code": "550041",
+    "name": "Periodismo Audiovisual",
+    "cycle": 9,
+    "credits": 6,
+    "type": "E",
+    "prereqs": [
+      "8336"
+    ]
+  },
+  {
+    "code": "550042",
+    "name": "Dirección Audiovisual",
+    "cycle": 9,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "8336"
+    ]
+  },
+  {
+    "code": "550079",
+    "name": "Proyectos de Animación",
+    "cycle": 9,
+    "credits": 5,
+    "type": "E",
+    "prereqs": [
+      "550062"
+    ]
+  },
+  {
+    "code": "550044",
+    "name": "Identidad Visual",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8896"
+    ]
+  },
+  {
+    "code": "550080",
+    "name": "Gestión Yproducción del Diseño",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8896"
+    ]
+  },
+  {
+    "code": "550046",
+    "name": "Trabajo de Investigación II",
+    "cycle": 10,
+    "credits": 5,
+    "type": "E",
+    "prereqs": [
+      "550091"
+    ]
+  },
+  {
+    "code": "550047",
+    "name": "Trabajo Profesional II",
+    "cycle": 10,
+    "credits": 5,
+    "type": "E",
+    "prereqs": [
+      "550092"
+    ]
+  },
+  {
+    "code": "8058",
+    "name": "Taller de Cine",
+    "cycle": 10,
+    "credits": 6,
+    "type": "E",
+    "prereqs": [
+      "8263",
+      "8336"
+    ]
+  },
+  {
+    "code": "8101",
+    "name": "Diseño Yejecución de Campañas Publicitarias",
+    "cycle": 10,
+    "credits": 6,
+    "type": "E",
+    "prereqs": [
+      "8059"
+    ]
+  },
+  {
+    "code": "8341",
+    "name": "Taller de Campañas Corporativas",
+    "cycle": 10,
+    "credits": 6,
+    "type": "E",
+    "prereqs": [
+      "550052",
+      "8336"
+    ]
+  },
+  {
+    "code": "550081",
+    "name": "Emprendimientos Sociales",
+    "cycle": 10,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "550004"
+    ]
+  },
+  {
+    "code": "550049",
+    "name": "Laboratorio de Proyectos Informativos",
+    "cycle": 10,
+    "credits": 5,
+    "type": "E",
+    "prereqs": [
+      "550075"
+    ]
+  },
+  {
+    "code": "550083",
+    "name": "Portafolio Fotográfico",
+    "cycle": 10,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "550055"
+    ]
+  },
+  {
+    "code": "550084",
+    "name": "Taller de Campañas Gráficas",
+    "cycle": 10,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "550069"
+    ]
+  },
+  {
+    "code": "520074",
+    "name": "Seguridad, Salud Ocupacional y Bienestar Organizac Ional",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "8342"
+    ]
+  }
+]

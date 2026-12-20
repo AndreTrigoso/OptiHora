@@ -14,15 +14,17 @@ import {
   Sunrise,
   Zap,
 } from 'lucide-react';
-import { getCoursePalette } from '../data/demoData';
+import { getCoursePalette } from '../data/scheduleDefaults';
 import type { MiUlimaParseResult } from '../services/miUlimaParser';
 import type { Course, Weights } from '../types/schedule';
+import { MainNavTabs, type MainTab } from './MainNavTabs';
 
 interface PreferencesWizardProps {
+  activeTab: MainTab;
+  onTabChange: (tab: MainTab) => void;
   courses: Course[];
   initialWeights: Weights;
   importSummary: MiUlimaParseResult | null;
-  isDemo: boolean;
   onBackToOnboarding: () => void;
   onComplete: (selectedCourses: Course[], weights: Weights) => void;
 }
@@ -82,10 +84,11 @@ function quantizeWeight(w: number): PreferenceLevel {
 }
 
 export const PreferencesWizard: React.FC<PreferencesWizardProps> = ({
+  activeTab,
+  onTabChange,
   courses,
   initialWeights,
   importSummary,
-  isDemo,
   onBackToOnboarding,
   onComplete,
 }) => {
@@ -153,7 +156,7 @@ export const PreferencesWizard: React.FC<PreferencesWizardProps> = ({
     <div className="min-h-screen bg-[#F5F6F8] text-[#111827]">
       {/* Header */}
       <header className="border-b border-gray-200 bg-white">
-        <div className="mx-auto flex max-w-4xl items-center justify-between px-4 py-3.5 sm:px-6">
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
           <div className="flex items-center gap-2.5">
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#F26522] text-white">
               <Cpu className="h-4 w-4" />
@@ -162,6 +165,8 @@ export const PreferencesWizard: React.FC<PreferencesWizardProps> = ({
               Opti<span className="text-[#F26522]">Hora</span>
             </span>
           </div>
+
+          <MainNavTabs activeTab={activeTab} onChange={onTabChange} />
 
           {/* Stepper Pill */}
           <div className="flex items-center gap-2 text-xs font-semibold">
@@ -221,9 +226,7 @@ export const PreferencesWizard: React.FC<PreferencesWizardProps> = ({
                       ¿Qué cursos llevarás este ciclo?
                     </h1>
                     <p className="mt-1 text-xs text-[#4B5563]">
-                      {isDemo
-                        ? 'Pre-seleccionamos 6 cursos de ejemplo. Puedes activar o desactivar los que prefieras.'
-                        : 'Marca los 4 a 6 cursos que planeas matricular este ciclo para calcular tu horario.'}
+                      Marca los 4 a 6 cursos que planeas matricular este ciclo para calcular tu horario.
                     </p>
                   </div>
 

@@ -1,0 +1,703 @@
+[
+  {
+    "code": "510003",
+    "name": "Lenguaje y Comunicación I",
+    "cycle": 1,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510006",
+    "name": "Procesos Psicológicos",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510007",
+    "name": "Ética Ciudadana",
+    "cycle": 1,
+    "credits": 2,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6509",
+    "name": "Matemática para Arquitectura",
+    "cycle": 1,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "700118",
+    "name": "Dibujo I",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "700001",
+    "name": "Proyecto de Arquitectura I",
+    "cycle": 1,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6511",
+    "name": "Lenguaje y Comunicación II",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "510010",
+    "name": "Filosofía Aplicada",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6510",
+    "name": "Economía y Empresa",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "51001",
+    "name": "Introducción al Comercio Internacional",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "700004",
+    "name": "Dibujo II",
+    "cycle": 2,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "700118"
+    ]
+  },
+  {
+    "code": "700107",
+    "name": "Proyecto de Arquitectura II",
+    "cycle": 2,
+    "credits": 6,
+    "type": "O",
+    "prereqs": [
+      "700001"
+    ]
+  },
+  {
+    "code": "700056",
+    "name": "Dibujo III",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700004"
+    ]
+  },
+  {
+    "code": "700121",
+    "name": "Edificación Sostenible I",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "700060",
+    "name": "Física",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6509"
+    ]
+  },
+  {
+    "code": "700122",
+    "name": "Introducción a la Arquitectura",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "700123",
+    "name": "Urbanismo y Medio Ambiente I",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "51001"
+    ]
+  },
+  {
+    "code": "700055",
+    "name": "Proyecto de Arquitectura III",
+    "cycle": 3,
+    "credits": 8,
+    "type": "O",
+    "prereqs": [
+      "700107"
+    ]
+  },
+  {
+    "code": "700124",
+    "name": "Edificación Sostenible I I",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700121"
+    ]
+  },
+  {
+    "code": "700108",
+    "name": "Grafica Digital",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700056"
+    ]
+  },
+  {
+    "code": "700063",
+    "name": "Historia y Teoría de la Arquitectura I",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700122"
+    ]
+  },
+  {
+    "code": "700066",
+    "name": "Orientación Estructural",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700060"
+    ]
+  },
+  {
+    "code": "700125",
+    "name": "Tecnología Ambiental I",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700121"
+    ]
+  },
+  {
+    "code": "700061",
+    "name": "Proyecto de Arquitectura I V",
+    "cycle": 4,
+    "credits": 8,
+    "type": "O",
+    "prereqs": [
+      "700055"
+    ]
+  },
+  {
+    "code": "700109",
+    "name": "Dibujo y presentación de Proyectos",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700056"
+    ]
+  },
+  {
+    "code": "700126",
+    "name": "Diseño Estructural I",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700066"
+    ]
+  },
+  {
+    "code": "700069",
+    "name": "Historia y Teoría de la Arquitectura I I",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700063"
+    ]
+  },
+  {
+    "code": "700110",
+    "name": "Instalaciones I",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700124"
+    ]
+  },
+  {
+    "code": "700127",
+    "name": "Urbanismo y Medio Ambiente II",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700123"
+    ]
+  },
+  {
+    "code": "700067",
+    "name": "Proyecto de Arquitectura V",
+    "cycle": 5,
+    "credits": 8,
+    "type": "O",
+    "prereqs": [
+      "700061"
+    ]
+  },
+  {
+    "code": "700128",
+    "name": "Diseño Estructural I I",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700126"
+    ]
+  },
+  {
+    "code": "700075",
+    "name": "Historia y Teoría de la Arquitectura II I",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700069"
+    ]
+  },
+  {
+    "code": "700111",
+    "name": "Instalaciones I I",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700109",
+      "700110"
+    ]
+  },
+  {
+    "code": "700058",
+    "name": "Estadística",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "700073",
+    "name": "Proyecto de Arquitectura V I",
+    "cycle": 6,
+    "credits": 8,
+    "type": "O",
+    "prereqs": [
+      "700067",
+      "700066"
+    ]
+  },
+  {
+    "code": "700082",
+    "name": "Gestión de Proyectos I",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700058"
+    ]
+  },
+  {
+    "code": "700081",
+    "name": "Historia de la Arquitectura Peruana",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700075"
+    ]
+  },
+  {
+    "code": "700112",
+    "name": "Metrados, Presupuesto y Programación de Obra",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700128",
+      "700111"
+    ]
+  },
+  {
+    "code": "700079",
+    "name": "Proyecto de Arquitectura VI I",
+    "cycle": 7,
+    "credits": 8,
+    "type": "O",
+    "prereqs": [
+      "700073"
+    ]
+  },
+  {
+    "code": "700086",
+    "name": "Desarrollo de Proyecto",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700128",
+      "700111"
+    ]
+  },
+  {
+    "code": "700087",
+    "name": "Gestión de Proyectos II",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700112",
+      "700082"
+    ]
+  },
+  {
+    "code": "700085",
+    "name": "Proyecto de Arquitectura VII I",
+    "cycle": 8,
+    "credits": 8,
+    "type": "O",
+    "prereqs": [
+      "700127"
+    ]
+  },
+  {
+    "code": "700095",
+    "name": "Gestión de Proyectos II I",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700087",
+      "700086"
+    ]
+  },
+  {
+    "code": "700094",
+    "name": "Proyecto de Arquitectura IX",
+    "cycle": 9,
+    "credits": 8,
+    "type": "O",
+    "prereqs": [
+      "700085"
+    ]
+  },
+  {
+    "code": "700120",
+    "name": "Gestión de Proyectos I V",
+    "cycle": 10,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "700095"
+    ]
+  },
+  {
+    "code": "700117",
+    "name": "Proyecto de Fin de Carrera",
+    "cycle": 10,
+    "credits": 10,
+    "type": "O",
+    "prereqs": [
+      "700094"
+    ]
+  },
+  {
+    "code": "700119",
+    "name": "Seminario de Investigación en Arquitectura",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "700081"
+    ]
+  },
+  {
+    "code": "520074",
+    "name": "Seguridad, Salud Ocupacional y Bienestar Organizacional",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "700067"
+    ]
+  },
+  {
+    "code": "700088",
+    "name": "Fotografía",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "700089",
+    "name": "Apuntes",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "700090",
+    "name": "Cad Avanzado",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "700092",
+    "name": "Arquitectura paisajista",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "700123"
+    ]
+  },
+  {
+    "code": "700093",
+    "name": "Conservación del Patrimonio Edificado",
+    "cycle": 8,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "700081"
+    ]
+  },
+  {
+    "code": "700113",
+    "name": "Diseño y Fabricación Digital",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "700096",
+    "name": "Acabados de Construcción",
+    "cycle": 9,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "700086"
+    ]
+  },
+  {
+    "code": "700099",
+    "name": "Análisis Regional y Urbano",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "700127"
+    ]
+  },
+  {
+    "code": "700100",
+    "name": "Acústica",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "700101",
+    "name": "Conservación de Centros Históricos",
+    "cycle": 8,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "700081",
+      "700127"
+    ]
+  },
+  {
+    "code": "700115",
+    "name": "Topografía y Mecánica de Suelos",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "700124"
+    ]
+  },
+  {
+    "code": "700116",
+    "name": "Diseño Lumínico Arquitectónico",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "700125"
+    ]
+  },
+  {
+    "code": "700129",
+    "name": "Historia del Arte",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "700130",
+    "name": "Teoría del Diseño de la Vivienda",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "700131",
+    "name": "Urbanismo y Medio Ambiente III",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "700127"
+    ]
+  },
+  {
+    "code": "700132",
+    "name": "Diseño Estructural III",
+    "cycle": 7,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "700128"
+    ]
+  },
+  {
+    "code": "700133",
+    "name": "Tecnología Ambiental II",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "700125"
+    ]
+  },
+  {
+    "code": "700134",
+    "name": "Diseño de Interiores",
+    "cycle": 7,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "700111"
+    ]
+  },
+  {
+    "code": "700135",
+    "name": "Diseño y Construcción en Madera",
+    "cycle": 7,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "700128"
+    ]
+  },
+  {
+    "code": "700136",
+    "name": "Diseño y Análisis Cartográfico",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "700123"
+    ]
+  },
+  {
+    "code": "700137",
+    "name": "Arquitectura Latinoamericana Contemporánea",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": []
+  },
+  {
+    "code": "700138",
+    "name": "Seminario de Arquitectura y Diseño de Interiores",
+    "cycle": 10,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "700096",
+      "700134"
+    ]
+  },
+  {
+    "code": "700139",
+    "name": "Seminario de Conservación del Patrimonio Edificado",
+    "cycle": 9,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "700093",
+      "700101"
+    ]
+  },
+  {
+    "code": "700140",
+    "name": "Seminario de Tecnologías de Edificación",
+    "cycle": 8,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "700133",
+      "700132"
+    ]
+  },
+  {
+    "code": "700141",
+    "name": "Seminario de Urbanismo y Medio Ambiente",
+    "cycle": 7,
+    "credits": 4,
+    "type": "E",
+    "prereqs": [
+      "700131",
+      "700136"
+    ]
+  }
+]

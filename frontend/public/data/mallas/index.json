@@ -1,0 +1,197 @@
+[
+  {
+    "id": "administracion",
+    "name": "Administración",
+    "plan": "Plan de Estudios 2027-1",
+    "maxCycle": 10,
+    "totalCredits": 194,
+    "electiveCreditsRequired": 18,
+    "electiveSlotsByCycle": {},
+    "source": "https://www.ulima.edu.pe/pregrado/administracion",
+    "file": "administracion.json"
+  },
+  {
+    "id": "arquitectura",
+    "name": "Arquitectura",
+    "plan": "Plan de Estudios 2026-1",
+    "maxCycle": 10,
+    "totalCredits": 206,
+    "electiveCreditsRequired": 14,
+    "electiveSlotsByCycle": {
+      "6": 1,
+      "7": 1,
+      "8": 2,
+      "9": 4,
+      "10": 1
+    },
+    "source": "https://www.ulima.edu.pe/pregrado/arquitectura",
+    "file": "arquitectura.json"
+  },
+  {
+    "id": "comunicacion",
+    "name": "Comunicación",
+    "plan": "Plan de Estudios 2026-1",
+    "maxCycle": 10,
+    "totalCredits": 200,
+    "electiveCreditsRequired": 77,
+    "electiveSlotsByCycle": {},
+    "source": "https://www.ulima.edu.pe/pregrado/comunicacion",
+    "file": "comunicacion.json"
+  },
+  {
+    "id": "contabilidad",
+    "name": "Contabilidad y Finanzas",
+    "plan": "Plan de Estudios 2026-1",
+    "maxCycle": 10,
+    "totalCredits": 209,
+    "electiveCreditsRequired": 24,
+    "electiveSlotsByCycle": {},
+    "source": "https://www.ulima.edu.pe/pregrado/contabilidad-y-finanzas",
+    "file": "contabilidad.json"
+  },
+  {
+    "id": "derecho",
+    "name": "Derecho",
+    "plan": "Plan de Estudios 2026-2",
+    "maxCycle": 12,
+    "totalCredits": 251,
+    "electiveCreditsRequired": 36,
+    "electiveSlotsByCycle": {},
+    "source": "https://www.ulima.edu.pe/pregrado/derecho",
+    "file": "derecho.json"
+  },
+  {
+    "id": "economia",
+    "name": "Economía",
+    "plan": "Plan de Estudios 2026-1",
+    "maxCycle": 10,
+    "totalCredits": 209,
+    "electiveCreditsRequired": 18,
+    "electiveSlotsByCycle": {},
+    "source": "https://www.ulima.edu.pe/pregrado/economia",
+    "file": "economia.json"
+  },
+  {
+    "id": "ambiental",
+    "name": "Ingeniería Ambiental",
+    "plan": "Plan de Estudios 2025-1",
+    "maxCycle": 10,
+    "totalCredits": 202,
+    "electiveCreditsRequired": 24,
+    "electiveSlotsByCycle": {
+      "6": 1,
+      "7": 1,
+      "8": 2,
+      "9": 2,
+      "10": 2
+    },
+    "source": "https://www.ulima.edu.pe/pregrado/ingenieria-ambiental",
+    "file": "ambiental.json"
+  },
+  {
+    "id": "civil",
+    "name": "Ingeniería Civil",
+    "plan": "Plan de Estudios 2026-1",
+    "maxCycle": 10,
+    "totalCredits": 205,
+    "electiveCreditsRequired": 15,
+    "electiveSlotsByCycle": {
+      "8": 1,
+      "9": 2,
+      "10": 2
+    },
+    "source": "https://www.ulima.edu.pe/pregrado/ingenieria-civil",
+    "file": "civil.json"
+  },
+  {
+    "id": "sistemas",
+    "name": "Ingeniería de Sistemas",
+    "plan": "Plan de Estudios 2026-1",
+    "maxCycle": 10,
+    "totalCredits": 205,
+    "electiveCreditsRequired": 21,
+    "electiveSlotsByCycle": {
+      "6": 1,
+      "7": 1,
+      "8": 2,
+      "9": 1,
+      "10": 2
+    },
+    "source": "https://www.ulima.edu.pe/pregrado/ingenieria-de-sistemas",
+    "file": "sistemas.json"
+  },
+  {
+    "id": "industrial",
+    "name": "Ingeniería Industrial",
+    "plan": "Plan de Estudios 2026-1",
+    "maxCycle": 10,
+    "totalCredits": 205,
+    "electiveCreditsRequired": 24,
+    "electiveSlotsByCycle": {
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 2,
+      "10": 3
+    },
+    "source": "https://www.ulima.edu.pe/pregrado/ingenieria-industrial",
+    "file": "industrial.json"
+  },
+  {
+    "id": "mecatronica",
+    "name": "Ingeniería Mecatrónica",
+    "plan": "Plan de Estudios 2026-1",
+    "maxCycle": 10,
+    "totalCredits": 205,
+    "electiveCreditsRequired": 18,
+    "electiveSlotsByCycle": {
+      "7": 1,
+      "8": 1,
+      "9": 2,
+      "10": 2
+    },
+    "source": "https://www.ulima.edu.pe/pregrado/ingenieria-mecatronica",
+    "file": "mecatronica.json"
+  },
+  {
+    "id": "marketing",
+    "name": "Marketing",
+    "plan": "Plan de Estudios Vigente",
+    "maxCycle": 10,
+    "totalCredits": 209,
+    "electiveCreditsRequired": 18,
+    "electiveSlotsByCycle": {},
+    "source": "https://www.ulima.edu.pe/pregrado/marketing",
+    "file": "marketing.json"
+  },
+  {
+    "id": "negocios-internacionales",
+    "name": "Negocios Internacionales",
+    "plan": "Plan de Estudios 2026-1",
+    "maxCycle": 10,
+    "totalCredits": 209,
+    "electiveCreditsRequired": 18,
+    "electiveSlotsByCycle": {},
+    "source": "https://www.ulima.edu.pe/pregrado/negocios-internacionales",
+    "file": "negocios-internacionales.json"
+  },
+  {
+    "id": "psicologia",
+    "name": "Psicología",
+    "plan": "Plan de Estudios 2026-1",
+    "maxCycle": 12,
+    "totalCredits": 237,
+    "electiveCreditsRequired": 15,
+    "electiveSlotsByCycle": {
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1
+    },
+    "source": "https://www.ulima.edu.pe/pregrado/psicologia",
+    "file": "psicologia.json"
+  }
+]

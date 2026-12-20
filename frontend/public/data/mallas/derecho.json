@@ -1,0 +1,1208 @@
+[
+  {
+    "code": "510003",
+    "name": "Lenguaje y Comunicación I",
+    "cycle": 1,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510006",
+    "name": "Procesos Psicológicos",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510007",
+    "name": "Ética Ciudadana",
+    "cycle": 1,
+    "credits": 2,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6508",
+    "name": "Metodologías de Investigación",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510008",
+    "name": "Historia Económica Nacional Contemporánea",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510009",
+    "name": "Lógica y Análisis Cuantitativo",
+    "cycle": 1,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6511",
+    "name": "Lenguaje y Comunicación II",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "510010",
+    "name": "Filosofía Aplicada",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6510",
+    "name": "Economía y Empresa",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510011",
+    "name": "Introducción al Comercio Internacional",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510012",
+    "name": "Apreciación Literaria",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "510013",
+    "name": "Historia General del Arte",
+    "cycle": 2,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "510006"
+    ]
+  },
+  {
+    "code": "610030",
+    "name": "Expresión Escrita",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6511"
+    ]
+  },
+  {
+    "code": "610031",
+    "name": "Problemática Nacional",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6510"
+    ]
+  },
+  {
+    "code": "6227",
+    "name": "Historia General del Derecho",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "7196",
+    "name": "Introducción a la Ciencia Política",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "7209",
+    "name": "Introducción a las Ciencias Jurídicas",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "7210",
+    "name": "Derecho Civil I (Principios Generales y Personas Naturales)",
+    "cycle": 3,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "7020",
+    "name": "Introducción al Derecho Procesal",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7210",
+      "7209"
+    ]
+  },
+  {
+    "code": "7040",
+    "name": "Derecho Romano",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6227"
+    ]
+  },
+  {
+    "code": "7208",
+    "name": "Derecho Penal I (Parte General)",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7209"
+    ]
+  },
+  {
+    "code": "7219",
+    "name": "Derecho Constitucional I (Derecho Constitucional General)",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7209",
+      "7196"
+    ]
+  },
+  {
+    "code": "7009",
+    "name": "Derecho Penal II",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7208"
+    ]
+  },
+  {
+    "code": "7212",
+    "name": "Derecho Civil III (Acto Jurídico)",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7210"
+    ]
+  },
+  {
+    "code": "7220",
+    "name": "Derecho Constitucional II (Derecho Constitucional Peruano)",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7219"
+    ]
+  },
+  {
+    "code": "7270",
+    "name": "Filosofía del Derecho",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7209",
+      "510010"
+    ]
+  },
+  {
+    "code": "7410",
+    "name": "Derecho Procesal Civil I",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7020"
+    ]
+  },
+  {
+    "code": "7422",
+    "name": "Introducción a la Economía y Derecho",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7209",
+      "6510"
+    ]
+  },
+  {
+    "code": "7046",
+    "name": "Derecho Administrativo I",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7220"
+    ]
+  },
+  {
+    "code": "7067",
+    "name": "Derecho Procesal Penal I",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7020",
+      "7009"
+    ]
+  },
+  {
+    "code": "7105",
+    "name": "Derecho Procesal Constitucional",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7220",
+      "7410"
+    ]
+  },
+  {
+    "code": "7213",
+    "name": "Derecho Civil IV (Reales)",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7212"
+    ]
+  },
+  {
+    "code": "7411",
+    "name": "Derecho Procesal Civil II",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7410"
+    ]
+  },
+  {
+    "code": "4026",
+    "name": "Introducción a la Contabilidad",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "610002",
+    "name": "Derecho Civil V (Familia)",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7213"
+    ]
+  },
+  {
+    "code": "7060",
+    "name": "Derecho Administrativo II",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7046"
+    ]
+  },
+  {
+    "code": "7113",
+    "name": "Derecho Comercial I (Parte General)",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7213"
+    ]
+  },
+  {
+    "code": "7238",
+    "name": "Derecho Procesal Penal II",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7067"
+    ]
+  },
+  {
+    "code": "7240",
+    "name": "Derecho Civil VI (Obligaciones)",
+    "cycle": 7,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "7213"
+    ]
+  },
+  {
+    "code": "7412",
+    "name": "Derecho Procesal Civil III",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7411"
+    ]
+  },
+  {
+    "code": "6228",
+    "name": "Historia del Derecho Peruano",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "6227"
+    ]
+  },
+  {
+    "code": "6230",
+    "name": "Historia de las Ideas Políticas",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7196",
+      "6227"
+    ]
+  },
+  {
+    "code": "7106",
+    "name": "Derecho Pesquero",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7046"
+    ]
+  },
+  {
+    "code": "7197",
+    "name": "Ciencia Política",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7196"
+    ]
+  },
+  {
+    "code": "7227",
+    "name": "Derecho Ambiental",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7046"
+    ]
+  },
+  {
+    "code": "7228",
+    "name": "Criminología",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7009"
+    ]
+  },
+  {
+    "code": "7229",
+    "name": "Derecho Judicial",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7410"
+    ]
+  },
+  {
+    "code": "7231",
+    "name": "Derecho Municipal y Gobierno Locales",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7220"
+    ]
+  },
+  {
+    "code": "610003",
+    "name": "Teoría del Conflicto y Marc's",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7410"
+    ]
+  },
+  {
+    "code": "610004",
+    "name": "Derecho Civil VIII (Sucesiones)",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7240",
+      "610002"
+    ]
+  },
+  {
+    "code": "7233",
+    "name": "Derecho Laboral I (Parte General)",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7240",
+      "7060"
+    ]
+  },
+  {
+    "code": "7242",
+    "name": "Derecho Comercial II (Sociedades I)",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7113"
+    ]
+  },
+  {
+    "code": "7245",
+    "name": "Derecho Civil VII (Contratos Parte General)",
+    "cycle": 8,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "7240"
+    ]
+  },
+  {
+    "code": "7250",
+    "name": "Derecho Tributario I (Código Tributario)",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7060"
+    ]
+  },
+  {
+    "code": "3060",
+    "name": "Economía y Derecho",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7422",
+      "7240"
+    ]
+  },
+  {
+    "code": "7107",
+    "name": "Contratación Pública",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7060"
+    ]
+  },
+  {
+    "code": "7215",
+    "name": "Derecho del Niño y del Adolescente",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "610002"
+    ]
+  },
+  {
+    "code": "7118",
+    "name": "Servicios Públicos y Concesiones de Bienes Públicos",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7060"
+    ]
+  },
+  {
+    "code": "610032",
+    "name": "Negociaci Ón/ Negotiation",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7240"
+    ]
+  },
+  {
+    "code": "610005",
+    "name": "Inglés Jurídico I",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7240"
+    ]
+  },
+  {
+    "code": "610006",
+    "name": "Fundamentos de la Regulación",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7060"
+    ]
+  },
+  {
+    "code": "610007",
+    "name": "Temas de Derecho I",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7046"
+    ]
+  },
+  {
+    "code": "610027",
+    "name": "Propiedad Intelectual",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7213"
+    ]
+  },
+  {
+    "code": "610028",
+    "name": "Instrumentos de Gestión Ambiental",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7060"
+    ]
+  },
+  {
+    "code": "7115",
+    "name": "Derecho Tributario II",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7250"
+    ]
+  },
+  {
+    "code": "7117",
+    "name": "Derecho Civil IX (Contratos Típicos)",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7245"
+    ]
+  },
+  {
+    "code": "7230",
+    "name": "Derecho Penal III (Penal Económico)",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7250",
+      "7242",
+      "7009"
+    ]
+  },
+  {
+    "code": "7243",
+    "name": "Derecho Comercial III (Sociedades II)",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7242"
+    ]
+  },
+  {
+    "code": "7362",
+    "name": "Derecho Laboral II (Derecho Laboral Individual)",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7233"
+    ]
+  },
+  {
+    "code": "2686",
+    "name": "Finanzas Corporativas",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7242",
+      "7240"
+    ]
+  },
+  {
+    "code": "7122",
+    "name": "Estados Financieros",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "4026"
+    ]
+  },
+  {
+    "code": "7256",
+    "name": "Tutela del Consumidor",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7113"
+    ]
+  },
+  {
+    "code": "7263",
+    "name": "Derecho Bancario",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7245",
+      "7242"
+    ]
+  },
+  {
+    "code": "7365",
+    "name": "Derecho de la Competencia",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7113"
+    ]
+  },
+  {
+    "code": "7388",
+    "name": "Derecho Concursal",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7242"
+    ]
+  },
+  {
+    "code": "7423",
+    "name": "Derecho Urbanístico",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7245",
+      "7046"
+    ]
+  },
+  {
+    "code": "610008",
+    "name": "Calidad y Control Regulatorio",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7060"
+    ]
+  },
+  {
+    "code": "610009",
+    "name": "Derecho y Tecnología I",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7242",
+      "7060"
+    ]
+  },
+  {
+    "code": "610010",
+    "name": "Introducción al Sistema Jurídico Norteamericano",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7220",
+      "7245"
+    ]
+  },
+  {
+    "code": "610011",
+    "name": "Derecho Civil X (Garantías)",
+    "cycle": 10,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7245"
+    ]
+  },
+  {
+    "code": "610012",
+    "name": "Seminario de Investigación I",
+    "cycle": 10,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7250",
+      "7117",
+      "7242"
+    ]
+  },
+  {
+    "code": "7042",
+    "name": "Derecho Internacional Público",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7220"
+    ]
+  },
+  {
+    "code": "7262",
+    "name": "Arbitraje",
+    "cycle": 10,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7242",
+      "7412"
+    ]
+  },
+  {
+    "code": "7336",
+    "name": "Derecho Comercial IV (Títulos Valores)",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7245",
+      "7242"
+    ]
+  },
+  {
+    "code": "7059",
+    "name": "Derecho de la Energía",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7117",
+      "7060"
+    ]
+  },
+  {
+    "code": "7145",
+    "name": "Fusiones y Adquisiciones",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7243"
+    ]
+  },
+  {
+    "code": "7287",
+    "name": "Mercado de Valores",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7117",
+      "7242"
+    ]
+  },
+  {
+    "code": "7335",
+    "name": "Contratos Mercantiles",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7117",
+      "7242"
+    ]
+  },
+  {
+    "code": "7343",
+    "name": "Derecho Laboral III (Derecho Laboral Colectivo)",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7233"
+    ]
+  },
+  {
+    "code": "7355",
+    "name": "Seminario de Derecho Procesal Civil",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7117"
+    ]
+  },
+  {
+    "code": "610013",
+    "name": "Inglés Jurídico II",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7117",
+      "7242"
+    ]
+  },
+  {
+    "code": "610014",
+    "name": "Derecho y Tecnología II",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7242",
+      "7060"
+    ]
+  },
+  {
+    "code": "610015",
+    "name": "Compliance",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7243",
+      "7115"
+    ]
+  },
+  {
+    "code": "520074",
+    "name": "Seguridad, Salud Ocupacional y Bienestar Organizacional",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7362"
+    ]
+  },
+  {
+    "code": "610017",
+    "name": "Temas de Derecho II",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7245"
+    ]
+  },
+  {
+    "code": "1470",
+    "name": "Ética Profesional",
+    "cycle": 11,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "7270"
+    ]
+  },
+  {
+    "code": "7044",
+    "name": "Derecho Registral y Notarial",
+    "cycle": 11,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "7117",
+      "7242"
+    ]
+  },
+  {
+    "code": "7261",
+    "name": "Derecho Civil XI (Responsabilidad Civil)",
+    "cycle": 11,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "7117"
+    ]
+  },
+  {
+    "code": "7255",
+    "name": "Derecho de la Integración",
+    "cycle": 11,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7042"
+    ]
+  },
+  {
+    "code": "7259",
+    "name": "Derecho de Seguros",
+    "cycle": 11,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7243",
+      "610004"
+    ]
+  },
+  {
+    "code": "7266",
+    "name": "Derecho Minero",
+    "cycle": 11,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7243",
+      "7060"
+    ]
+  },
+  {
+    "code": "7267",
+    "name": "Política Internacional",
+    "cycle": 11,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7242",
+      "7042"
+    ]
+  },
+  {
+    "code": "7273",
+    "name": "Seminario de Propiedad",
+    "cycle": 11,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "610011"
+    ]
+  },
+  {
+    "code": "7280",
+    "name": "Comercio Internacional",
+    "cycle": 11,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7242",
+      "7042"
+    ]
+  },
+  {
+    "code": "7284",
+    "name": "Derecho Tributario III (Imposición al Consumo)",
+    "cycle": 11,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7250"
+    ]
+  },
+  {
+    "code": "7334",
+    "name": "Contratos Bancarios",
+    "cycle": 11,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7336",
+      "7117"
+    ]
+  },
+  {
+    "code": "7344",
+    "name": "Derecho Laboral IV (Derecho Procesal del Trabajo)",
+    "cycle": 11,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7362"
+    ]
+  },
+  {
+    "code": "610019",
+    "name": "Arbitrajes Especiales y Dispute Boards",
+    "cycle": 11,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7262"
+    ]
+  },
+  {
+    "code": "610020",
+    "name": "Project Finance",
+    "cycle": 11,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7243"
+    ]
+  },
+  {
+    "code": "610021",
+    "name": "Fondos",
+    "cycle": 11,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7243"
+    ]
+  },
+  {
+    "code": "610022",
+    "name": "Derecho de la Construcción",
+    "cycle": 11,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7117"
+    ]
+  },
+  {
+    "code": "610029",
+    "name": "Regulación de Servicios Públicos",
+    "cycle": 11,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7243"
+    ]
+  },
+  {
+    "code": "610023",
+    "name": "Introducción a las Técnicas de Litigación Oral",
+    "cycle": 12,
+    "credits": 2,
+    "type": "O",
+    "prereqs": [
+      "7412"
+    ]
+  },
+  {
+    "code": "610018",
+    "name": "Seminario de Investigación II",
+    "cycle": 12,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "610012"
+    ]
+  },
+  {
+    "code": "7032",
+    "name": "Derecho Internacional Privado",
+    "cycle": 12,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "610011"
+    ]
+  },
+  {
+    "code": "7278",
+    "name": "Seminario de Familia",
+    "cycle": 12,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "610004"
+    ]
+  },
+  {
+    "code": "7358",
+    "name": "Tributación Internacional",
+    "cycle": 12,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7250",
+      "7336"
+    ]
+  },
+  {
+    "code": "610024",
+    "name": "Seminario de Derecho Corporativo",
+    "cycle": 12,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7243"
+    ]
+  },
+  {
+    "code": "610025",
+    "name": "Temas de Derecho III",
+    "cycle": 12,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7245"
+    ]
+  },
+  {
+    "code": "610026",
+    "name": "Temas de Derecho IV",
+    "cycle": 12,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "7245"
+    ]
+  }
+]

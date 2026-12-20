@@ -1,0 +1,646 @@
+[
+  {
+    "code": "510003",
+    "name": "Lenguaje y Comunicación I",
+    "cycle": 1,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510006",
+    "name": "Procesos Psicológicos",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510007",
+    "name": "Ética Ciudadana",
+    "cycle": 1,
+    "credits": 2,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510005",
+    "name": "Introducción a la Ingeniería",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6508",
+    "name": "Metodologías de Investigación",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510014",
+    "name": "Precálculo",
+    "cycle": 1,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6511",
+    "name": "Lenguaje y Comunicación II",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "510010",
+    "name": "Filosofía Aplicada",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510015",
+    "name": "Fundamentos de Economía",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510011",
+    "name": "Introducción al Comercio Internacional",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6384",
+    "name": "Álgebra Lineal",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510014"
+    ]
+  },
+  {
+    "code": "6503",
+    "name": "Cálculo I",
+    "cycle": 2,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "510014"
+    ]
+  },
+  {
+    "code": "560040",
+    "name": "Inteligencia Artificial Aplicada",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "560042",
+    "name": "Cálculo II",
+    "cycle": 3,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "6503"
+    ]
+  },
+  {
+    "code": "450401",
+    "name": "Circuitos Digitales",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6384"
+    ]
+  },
+  {
+    "code": "1472",
+    "name": "Física I",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6503"
+    ]
+  },
+  {
+    "code": "560038",
+    "name": "Sistemas Organizacionales / Organizational Systems",
+    "cycle": 3,
+    "credits": 2,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "450403",
+    "name": "Dibujo Mecánico",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6384"
+    ]
+  },
+  {
+    "code": "710051",
+    "name": "Ecuaciones Diferenciales",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "560042"
+    ]
+  },
+  {
+    "code": "560046",
+    "name": "Estadística y Probabilidad",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "560042"
+    ]
+  },
+  {
+    "code": "560404",
+    "name": "Circuitos Eléctricos",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "450401"
+    ]
+  },
+  {
+    "code": "710088",
+    "name": "Física II",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "1472"
+    ]
+  },
+  {
+    "code": "450406",
+    "name": "Fundamentos de Máquinas y Mecanismos",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "450403"
+    ]
+  },
+  {
+    "code": "5643",
+    "name": "Química General",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "450407",
+    "name": "Análisis Complejo y Transformadas",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710051"
+    ]
+  },
+  {
+    "code": "450402",
+    "name": "Costos y Presupuestos",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "560038"
+    ]
+  },
+  {
+    "code": "450408",
+    "name": "Programación de Computadoras",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "560040"
+    ]
+  },
+  {
+    "code": "450409",
+    "name": "Mecánica Aplicada",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710088"
+    ]
+  },
+  {
+    "code": "450410",
+    "name": "Ingeniería de Resistencia de Materiales",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710088"
+    ]
+  },
+  {
+    "code": "450411",
+    "name": "Circuitos Electrónicos",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "560404"
+    ]
+  },
+  {
+    "code": "450412",
+    "name": "Análisis de Señales y Sistemas",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "450407"
+    ]
+  },
+  {
+    "code": "450413",
+    "name": "Tecnología de Materiales e Innovación",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "450410"
+    ]
+  },
+  {
+    "code": "450414",
+    "name": "Control de Sistemas Dinámicos I",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "450407"
+    ]
+  },
+  {
+    "code": "450415",
+    "name": "Ingeniería de Fluidos y Calor",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "450409"
+    ]
+  },
+  {
+    "code": "650009",
+    "name": "Desarrollo de Competencias Gerenciales",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "450416",
+    "name": "Microcontroladores",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "450408"
+    ]
+  },
+  {
+    "code": "450417",
+    "name": "Sensores y Actuadores Inteligentes",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "560404"
+    ]
+  },
+  {
+    "code": "450418",
+    "name": "Diseño y Manufactura Asistida por Computadora",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 125
+  },
+  {
+    "code": "450419",
+    "name": "Máquinas Eléctricas",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 125
+  },
+  {
+    "code": "450420",
+    "name": "Aprendizaje de Máquinas / Machine Learning",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 125
+  },
+  {
+    "code": "450421",
+    "name": "Sistemas Embebidos e IOT Industrial",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 125
+  },
+  {
+    "code": "450422",
+    "name": "Control de Sistemas Dinámicos II",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "450414"
+    ]
+  },
+  {
+    "code": "450423",
+    "name": "Formulación y Evaluación de Proyectos",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 125
+  },
+  {
+    "code": "450424",
+    "name": "Diseño de Sistemas Mecatrónicos",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 148
+  },
+  {
+    "code": "450425",
+    "name": "Proyecto de Investigación",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 148
+  },
+  {
+    "code": "450426",
+    "name": "Control de Procesos Industriales",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 148
+  },
+  {
+    "code": "450427",
+    "name": "Manufactura Integrada por Computadora",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 148
+  },
+  {
+    "code": "450428",
+    "name": "Procesamiento Digital de Imágenes",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 148
+  },
+  {
+    "code": "450429",
+    "name": "Diseño de Plantas Industriales",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 170
+  },
+  {
+    "code": "450430",
+    "name": "Proyecto Integrador de Mecatrónica I",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "450425"
+    ]
+  },
+  {
+    "code": "5674",
+    "name": "Gestión de Proyectos",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 170
+  },
+  {
+    "code": "450431",
+    "name": "Sistemas Robóticos Industriales",
+    "cycle": 10,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 185
+  },
+  {
+    "code": "450432",
+    "name": "Proyecto Integrador de Mecatrónica II",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "450430"
+    ]
+  },
+  {
+    "code": "450433",
+    "name": "Sistemas Neumáticos",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 120
+  },
+  {
+    "code": "450434",
+    "name": "Big Data",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 120
+  },
+  {
+    "code": "560079",
+    "name": "Gestión de Proyectos de Diseño",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 120
+  },
+  {
+    "code": "520074",
+    "name": "Seguridad, Salud Ocupacional y Bienestar Organizacional",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 130
+  },
+  {
+    "code": "450436",
+    "name": "Redes y Protocolos Industriales",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 140
+  },
+  {
+    "code": "450437",
+    "name": "Ciberseguridad",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 140
+  },
+  {
+    "code": "450438",
+    "name": "Tecnología Industrial",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 140
+  },
+  {
+    "code": "450439",
+    "name": "Sistemas Autónomos no Tripulados",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 160
+  },
+  {
+    "code": "450440",
+    "name": "Diseño y Fabricación de Grippers",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 160
+  },
+  {
+    "code": "450441",
+    "name": "Sistemas Scada",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 160
+  },
+  {
+    "code": "450442",
+    "name": "Visión Artificial para Robótica",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 160
+  },
+  {
+    "code": "450443",
+    "name": "Realidad Virtual y Aumentada",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 160
+  },
+  {
+    "code": "450445",
+    "name": "Digital Twin",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 160
+  },
+  {
+    "code": "560081",
+    "name": "Transformación Digital",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 160
+  },
+  {
+    "code": "560091",
+    "name": "Diseño y Prototipado",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 160
+  },
+  {
+    "code": "560090",
+    "name": "Tecnologías de Programación",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 160
+  },
+  {
+    "code": "560089",
+    "name": "Diseño de Proyectos Sostenibles",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 160
+  }
+]

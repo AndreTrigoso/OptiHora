@@ -1,0 +1,803 @@
+[
+  {
+    "code": "510003",
+    "name": "Lenguaje y Comunicación I",
+    "cycle": 1,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510007",
+    "name": "Ética Ciudadana",
+    "cycle": 1,
+    "credits": 2,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510016",
+    "name": "Matemática Aplicada a los Negocios I",
+    "cycle": 1,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510006",
+    "name": "Procesos Psicológicos",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6508",
+    "name": "Metodologías de Investigación",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510008",
+    "name": "Historia Económica Nacional Contemporánea",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510010",
+    "name": "Filosofía Aplicada",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6511",
+    "name": "Lenguaje y Comunicación II",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "6510",
+    "name": "Economía y Empresa",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510011",
+    "name": "Introducción al Comercio Internacional",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6502",
+    "name": "Estadística Básica para los Negocios",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510016"
+    ]
+  },
+  {
+    "code": "510017",
+    "name": "Matemática Aplicada a los Negocios II",
+    "cycle": 2,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "510016"
+    ]
+  },
+  {
+    "code": "520031",
+    "name": "Estadística para la Gestión Empresarial I",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6502"
+    ]
+  },
+  {
+    "code": "530631",
+    "name": "Cross-Cultural Management",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510011"
+    ]
+  },
+  {
+    "code": "530632",
+    "name": "Introduction to International Business",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6510"
+    ]
+  },
+  {
+    "code": "3232",
+    "name": "Matemática para la Gestión de Negocios",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "510017"
+    ]
+  },
+  {
+    "code": "530602",
+    "name": "International Relations",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510011"
+    ]
+  },
+  {
+    "code": "4123",
+    "name": "Contabilidad General",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "510017"
+    ]
+  },
+  {
+    "code": "530633",
+    "name": "Regulation of International Business Transactions",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530632"
+    ]
+  },
+  {
+    "code": "3326",
+    "name": "Microeconomía / Microeconomics",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530632"
+    ]
+  },
+  {
+    "code": "520034",
+    "name": "Estadística para la Gestión Empresarial II",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520031"
+    ]
+  },
+  {
+    "code": "530634",
+    "name": "Economic Integration Processes",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530602"
+    ]
+  },
+  {
+    "code": "530635",
+    "name": "Marketing Internacional, Estudio de Mercado y Estrategiasde Ventas / International Marketing, Market Research and Sales",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "520031"
+    ]
+  },
+  {
+    "code": "4384",
+    "name": "Strategies Costos y Presupuestos",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "4123"
+    ]
+  },
+  {
+    "code": "530636",
+    "name": "International Business Workshop I",
+    "cycle": 4,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "6511"
+    ]
+  },
+  {
+    "code": "530637",
+    "name": "Exports, Imports and Customs",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530633"
+    ]
+  },
+  {
+    "code": "3325",
+    "name": "Macroeconomía / Macroeconomics",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "3326"
+    ]
+  },
+  {
+    "code": "530638",
+    "name": "Métodos Cuantitativos para la Investigación en Negocios Internacionales",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520034"
+    ]
+  },
+  {
+    "code": "530639",
+    "name": "Inteligencia en los Negocios y Big Data",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530635",
+      "520034"
+    ]
+  },
+  {
+    "code": "530607",
+    "name": "Inteligencia de Mercados Internacionales / International Market Intelligence",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530635"
+    ]
+  },
+  {
+    "code": "530640",
+    "name": "Emprendimiento de Negocios Globales y Digitales",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530635"
+    ]
+  },
+  {
+    "code": "530641",
+    "name": "International Business Workshop II",
+    "cycle": 5,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [
+      "530632"
+    ]
+  },
+  {
+    "code": "530642",
+    "name": "International Logistics I",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530637"
+    ]
+  },
+  {
+    "code": "530611",
+    "name": "Teoría del Comercio Internacional / Theory of International Trade",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "3325"
+    ]
+  },
+  {
+    "code": "530643",
+    "name": "International Business Strategies and Sustainability",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "3325"
+    ]
+  },
+  {
+    "code": "530644",
+    "name": "Desarrollo e Innovación de Servicios Internacionales/ Development and Innovation of International Services",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "3325"
+    ]
+  },
+  {
+    "code": "530645",
+    "name": "Comportamiento de Mercados Internacionales",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530607"
+    ]
+  },
+  {
+    "code": "530646",
+    "name": "Finanzas Empresariales I",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "3232"
+    ]
+  },
+  {
+    "code": "530647",
+    "name": "Data AnalyticsAplicado a los Negocios Internacionales",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530639"
+    ]
+  },
+  {
+    "code": "4148",
+    "name": "Taller de Inteligencia de Mercados",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530607"
+    ]
+  },
+  {
+    "code": "530648",
+    "name": "Cooperación Internacional para el Desarrollo Sostenible",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530634"
+    ]
+  },
+  {
+    "code": "530649",
+    "name": "International Logistics II",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530642"
+    ]
+  },
+  {
+    "code": "530650",
+    "name": "Estrategia de Producción y Precios Internacionales / Production Strategy and International Pricing",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530643"
+    ]
+  },
+  {
+    "code": "4132",
+    "name": "Global Standards Requirements",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530644",
+      "530643"
+    ]
+  },
+  {
+    "code": "530651",
+    "name": "Estrategias Aplicadas para la Negociación Internacional / Applied Strategies to International Negotiation",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530634",
+      "530631"
+    ]
+  },
+  {
+    "code": "530652",
+    "name": "Innovation and International Product Development",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530645"
+    ]
+  },
+  {
+    "code": "530653",
+    "name": "Finanzas Empresariales II",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530646"
+    ]
+  },
+  {
+    "code": "520048",
+    "name": "Taller de Liderazgo y Habilidades Gerenciales",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530611"
+    ]
+  },
+  {
+    "code": "530671",
+    "name": "Global Supply Chain Management",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530649"
+    ]
+  },
+  {
+    "code": "520060",
+    "name": "Ética y Sostenibilidad Empresarial / Ethics And Business Sustainability",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530611"
+    ]
+  },
+  {
+    "code": "530672",
+    "name": "Seminario Integrador de Negocios Internacionales / International Business Research",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "530673",
+    "name": "Commercial Promotion, Sales and International Communication",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530652"
+    ]
+  },
+  {
+    "code": "530674",
+    "name": "Doing Global Business and Foreign Direct Investment",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530651"
+    ]
+  },
+  {
+    "code": "530675",
+    "name": "International Trade Finance I",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530653"
+    ]
+  },
+  {
+    "code": "530625",
+    "name": "Global Leadership",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530651"
+    ]
+  },
+  {
+    "code": "530654",
+    "name": "Gestión de Operaciones Globales I",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530649"
+    ]
+  },
+  {
+    "code": "530655",
+    "name": "Circularidad en Negocios Internacionales",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "4132"
+    ]
+  },
+  {
+    "code": "530656",
+    "name": "Taller Textil y Confecciones",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530650"
+    ]
+  },
+  {
+    "code": "530657",
+    "name": "Taller de Minería, Hidrocarburos y Energía",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530650"
+    ]
+  },
+  {
+    "code": "530658",
+    "name": "Innovación y Diseño de Productos Internacionales / Innovation and International Product Design",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530652"
+    ]
+  },
+  {
+    "code": "530659",
+    "name": "Diplomacia y Protocolo / Diplomacy and Protocol",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530634"
+    ]
+  },
+  {
+    "code": "530621",
+    "name": "Mercado de Valores / Stock Market",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530653"
+    ]
+  },
+  {
+    "code": "4130",
+    "name": "Global Human Resources",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "520060"
+    ]
+  },
+  {
+    "code": "530623",
+    "name": "Strategic Alliances",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "530624",
+    "name": "Seminario de Investigación en Negocios Internacionales I / International Business Research I",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530672"
+    ]
+  },
+  {
+    "code": "530660",
+    "name": "Política de Comercio Exterior Comparada",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530674"
+    ]
+  },
+  {
+    "code": "530661",
+    "name": "Desarrollo de Proyectos Sostenibles Internacionales / Development of International Sustainable Projects",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530673"
+    ]
+  },
+  {
+    "code": "530662",
+    "name": "International Trade Finance II",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530675"
+    ]
+  },
+  {
+    "code": "3310",
+    "name": "Taller de Logística Internacional",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530671"
+    ]
+  },
+  {
+    "code": "3295",
+    "name": "Oportunidades de Importación y Exportación",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530673"
+    ]
+  },
+  {
+    "code": "530665",
+    "name": "Taller de Agronegocios",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530650"
+    ]
+  },
+  {
+    "code": "530666",
+    "name": "Taller de Pesca y Acuicultura",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530650"
+    ]
+  },
+  {
+    "code": "530663",
+    "name": "Evaluación Financiera de Proyectos de Inversión",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530675"
+    ]
+  },
+  {
+    "code": "530664",
+    "name": "Advanced International Finance",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530675"
+    ]
+  },
+  {
+    "code": "520074",
+    "name": "Seguridad, Salud Ocupacional y Bienestar Organizacional",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "520060"
+    ]
+  },
+  {
+    "code": "530627",
+    "name": "Dirección Estratégica Internacional / International Strategic Management",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530623"
+    ]
+  },
+  {
+    "code": "530628",
+    "name": "Dirección Logística Global / Global Logistics Management",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530671"
+    ]
+  },
+  {
+    "code": "530667",
+    "name": "International Corporate Finance",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530662"
+    ]
+  },
+  {
+    "code": "530630",
+    "name": "Seminario de Investigación en Negocios Internacionales II / International Business Research II",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530624"
+    ]
+  },
+  {
+    "code": "530669",
+    "name": "Integración Económica Comercial Asia Pacífico",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530674"
+    ]
+  },
+  {
+    "code": "530668",
+    "name": "Gestión de Operaciones Globales II",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530671"
+    ]
+  },
+  {
+    "code": "530670",
+    "name": "Gestión del Riesgo en Proyectos Internacionales",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530675"
+    ]
+  }
+]

@@ -8,9 +8,13 @@ import {
   SlidersHorizontal,
   Upload,
 } from 'lucide-react';
+import { MainNavTabs, type MainTab } from './MainNavTabs';
 
 interface TopBarProps {
+  activeTab: MainTab;
+  onTabChange: (tab: MainTab) => void;
   canExportIcs: boolean;
+  showScheduleActions?: boolean;
   onGoHome: () => void;
   onOpenWizard: () => void;
   onOpenImportUlima: () => void;
@@ -20,7 +24,10 @@ interface TopBarProps {
 }
 
 export const TopBar: React.FC<TopBarProps> = ({
+  activeTab,
+  onTabChange,
   canExportIcs,
+  showScheduleActions = true,
   onGoHome,
   onOpenWizard,
   onOpenImportUlima,
@@ -68,6 +75,10 @@ export const TopBar: React.FC<TopBarProps> = ({
               </p>
             </div>
           </button>
+
+          <div className="hidden h-7 w-px bg-gray-200 sm:block" />
+
+          <MainNavTabs activeTab={activeTab} onChange={onTabChange} />
         </div>
 
         {/* Action Buttons */}
@@ -81,74 +92,78 @@ export const TopBar: React.FC<TopBarProps> = ({
             Subir .html Mi ULima
           </button>
 
-          <button
-            type="button"
-            onClick={onOpenWizard}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-gray-300 bg-white px-3 py-2 text-xs font-semibold text-[#111827] transition hover:bg-gray-50 active:scale-[0.98]"
-          >
-            <SlidersHorizontal className="h-3.5 w-3.5 text-[#F26522]" />
-            Asistente
-          </button>
+          {showScheduleActions && (
+            <>
+              <button
+                type="button"
+                onClick={onOpenWizard}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-gray-300 bg-white px-3 py-2 text-xs font-semibold text-[#111827] transition hover:bg-gray-50 active:scale-[0.98]"
+              >
+                <SlidersHorizontal className="h-3.5 w-3.5 text-[#F26522]" />
+                Asistente
+              </button>
 
-          {/* Import / Export JSON dropdown */}
-          <div className="relative">
-            <button
-              type="button"
-              onClick={() => setJsonMenuOpen((o) => !o)}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-gray-300 bg-white px-3 py-2 text-xs font-semibold text-[#111827] transition hover:bg-gray-50 active:scale-[0.98]"
-            >
-              <FileJson className="h-3.5 w-3.5 text-gray-500" />
-              JSON
-            </button>
+              {/* Import / Export JSON dropdown */}
+              <div className="relative">
+                <button
+                  type="button"
+                  onClick={() => setJsonMenuOpen((o) => !o)}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-gray-300 bg-white px-3 py-2 text-xs font-semibold text-[#111827] transition hover:bg-gray-50 active:scale-[0.98]"
+                >
+                  <FileJson className="h-3.5 w-3.5 text-gray-500" />
+                  JSON
+                </button>
 
-            {jsonMenuOpen && (
-              <>
-                <div
-                  className="fixed inset-0 z-40"
-                  onClick={() => setJsonMenuOpen(false)}
+                {jsonMenuOpen && (
+                  <>
+                    <div
+                      className="fixed inset-0 z-40"
+                      onClick={() => setJsonMenuOpen(false)}
+                    />
+                    <div className="ulima-surface absolute right-0 z-50 mt-2 w-56 rounded-xl p-1.5 shadow-elevated">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          onExportJson();
+                          setJsonMenuOpen(false);
+                        }}
+                        className="flex w-full items-center gap-2 rounded-lg px-3 py-2 text-left text-xs font-medium text-[#111827] transition hover:bg-gray-100"
+                      >
+                        <Download className="h-3.5 w-3.5 text-[#F26522]" />
+                        Exportar configuración (.json)
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => fileInputRef.current?.click()}
+                        className="flex w-full items-center gap-2 rounded-lg px-3 py-2 text-left text-xs font-medium text-[#111827] transition hover:bg-gray-100"
+                      >
+                        <Upload className="h-3.5 w-3.5 text-emerald-600" />
+                        Importar configuración (.json)
+                      </button>
+                    </div>
+                  </>
+                )}
+
+                <input
+                  ref={fileInputRef}
+                  type="file"
+                  accept=".json,application/json"
+                  className="hidden"
+                  onChange={handleFileChange}
                 />
-                <div className="ulima-surface absolute right-0 z-50 mt-2 w-56 rounded-xl p-1.5 shadow-elevated">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      onExportJson();
-                      setJsonMenuOpen(false);
-                    }}
-                    className="flex w-full items-center gap-2 rounded-lg px-3 py-2 text-left text-xs font-medium text-[#111827] transition hover:bg-gray-100"
-                  >
-                    <Download className="h-3.5 w-3.5 text-[#F26522]" />
-                    Exportar configuración (.json)
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => fileInputRef.current?.click()}
-                    className="flex w-full items-center gap-2 rounded-lg px-3 py-2 text-left text-xs font-medium text-[#111827] transition hover:bg-gray-100"
-                  >
-                    <Upload className="h-3.5 w-3.5 text-emerald-600" />
-                    Importar configuración (.json)
-                  </button>
-                </div>
-              </>
-            )}
+              </div>
 
-            <input
-              ref={fileInputRef}
-              type="file"
-              accept=".json,application/json"
-              className="hidden"
-              onChange={handleFileChange}
-            />
-          </div>
-
-          <button
-            type="button"
-            disabled={!canExportIcs}
-            onClick={onExportIcs}
-            className="inline-flex items-center gap-1.5 rounded-lg bg-[#F26522] px-3.5 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-[#D95314] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-45"
-          >
-            <CalendarPlus className="h-3.5 w-3.5" />
-            Exportar a Google Calendar (.ics)
-          </button>
+              <button
+                type="button"
+                disabled={!canExportIcs}
+                onClick={onExportIcs}
+                className="inline-flex items-center gap-1.5 rounded-lg bg-[#F26522] px-3.5 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-[#D95314] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-45"
+              >
+                <CalendarPlus className="h-3.5 w-3.5" />
+                Exportar a Google Calendar (.ics)
+              </button>
+            </>
+          )}
         </div>
       </div>
     </header>

@@ -11,7 +11,7 @@ import {
   Star,
   Trophy,
 } from 'lucide-react';
-import { getCoursePalette } from '../data/demoData';
+import { getCoursePalette } from '../data/scheduleDefaults';
 import type {
   Course,
   ScheduleSolution,

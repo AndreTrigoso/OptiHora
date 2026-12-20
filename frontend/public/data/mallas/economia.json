@@ -1,0 +1,711 @@
+[
+  {
+    "code": "510003",
+    "name": "Lenguaje y Comunicación I",
+    "cycle": 1,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510006",
+    "name": "Procesos Psicológicos",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510007",
+    "name": "Ética Ciudadana",
+    "cycle": 1,
+    "credits": 2,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510008",
+    "name": "Historia Económica Nacional Contemporánea",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6508",
+    "name": "Metodologías de Investigación",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510014",
+    "name": "Precálculo",
+    "cycle": 1,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6511",
+    "name": "Lenguaje y Comunicación II",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "510010",
+    "name": "Filosofía Aplicada",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510015",
+    "name": "Fundamentos de Economía",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510011",
+    "name": "Introducción al Comercio Internacional",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6384",
+    "name": "Álgebra Lineal",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510014"
+    ]
+  },
+  {
+    "code": "6337",
+    "name": "Cálculo I",
+    "cycle": 2,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "510014"
+    ]
+  },
+  {
+    "code": "530032",
+    "name": "Contabilidad para Economistas",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6337"
+    ]
+  },
+  {
+    "code": "530033",
+    "name": "Métodos Matemáticos I",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6337"
+    ]
+  },
+  {
+    "code": "1464",
+    "name": "Estadística General",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6384"
+    ]
+  },
+  {
+    "code": "530034",
+    "name": "Historia del Pensamiento Económico",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510015"
+    ]
+  },
+  {
+    "code": "530035",
+    "name": "Herramientas Informáticas para Economistas",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6384"
+    ]
+  },
+  {
+    "code": "530066",
+    "name": "Introducción a la Microeconomía",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "510015",
+      "6337"
+    ]
+  },
+  {
+    "code": "530002",
+    "name": "Teoría Microeconómica I",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530066",
+      "530033"
+    ]
+  },
+  {
+    "code": "1462",
+    "name": "Estadística Aplicada I",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "1464"
+    ]
+  },
+  {
+    "code": "3256",
+    "name": "Teoría Macroeconómica I",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530066",
+      "530033"
+    ]
+  },
+  {
+    "code": "530036",
+    "name": "Métodos Matemáticos II",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530033"
+    ]
+  },
+  {
+    "code": "530037",
+    "name": "Ciencia de Datos",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530035"
+    ]
+  },
+  {
+    "code": "530038",
+    "name": "Historia de la Economía Peruana",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530034"
+    ]
+  },
+  {
+    "code": "530039",
+    "name": "Teoría Microeconómica II",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530002"
+    ]
+  },
+  {
+    "code": "530004",
+    "name": "Estadística Aplicada II",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530037"
+    ]
+  },
+  {
+    "code": "530040",
+    "name": "Teoría Macroeconómica II",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530038",
+      "3256"
+    ]
+  },
+  {
+    "code": "530041",
+    "name": "Métodos Matemáticos III",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530036"
+    ]
+  },
+  {
+    "code": "530042",
+    "name": "Matemáticas Financieras y Actuariales",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530032",
+      "530036"
+    ]
+  },
+  {
+    "code": "530043",
+    "name": "Análisis Financiero",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530042"
+    ]
+  },
+  {
+    "code": "530006",
+    "name": "Economía Internacional",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530039"
+    ]
+  },
+  {
+    "code": "530044",
+    "name": "Teoría Macroeconómica III",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530040"
+    ]
+  },
+  {
+    "code": "530045",
+    "name": "Métodos Matemáticos IV",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530041"
+    ]
+  },
+  {
+    "code": "530008",
+    "name": "Teoría de Juegos",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530039"
+    ]
+  },
+  {
+    "code": "3304",
+    "name": "Econometría I",
+    "cycle": 6,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "530004",
+      "530041"
+    ]
+  },
+  {
+    "code": "530046",
+    "name": "Economía Financiera I",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530043"
+    ]
+  },
+  {
+    "code": "530010",
+    "name": "Organización Industrial",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530006",
+      "530008"
+    ]
+  },
+  {
+    "code": "530011",
+    "name": "Teoría y Política Monetaria",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530044"
+    ]
+  },
+  {
+    "code": "530047",
+    "name": "Economía Peruana Sectorial",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530044"
+    ]
+  },
+  {
+    "code": "530048",
+    "name": "Teoría Bancaria",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530008"
+    ]
+  },
+  {
+    "code": "3185",
+    "name": "Econometría II",
+    "cycle": 7,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "530045",
+      "3304"
+    ]
+  },
+  {
+    "code": "530049",
+    "name": "Evaluación Económica de Políticas",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "3185"
+    ]
+  },
+  {
+    "code": "530050",
+    "name": "Economía de la Elección Pública",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530011"
+    ]
+  },
+  {
+    "code": "530051",
+    "name": "Crecimiento y Desarrollo Económico",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530011"
+    ]
+  },
+  {
+    "code": "530052",
+    "name": "Mercado de Capitales",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530046"
+    ]
+  },
+  {
+    "code": "530053",
+    "name": "Tópicos Avanzados en Economía y Finanzas",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "3185"
+    ]
+  },
+  {
+    "code": "530054",
+    "name": "Economía Financiera II",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530046"
+    ]
+  },
+  {
+    "code": "530020",
+    "name": "Seminario de Investigación I",
+    "cycle": 9,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "530053"
+    ]
+  },
+  {
+    "code": "530021",
+    "name": "Política Económica",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530050"
+    ]
+  },
+  {
+    "code": "530058",
+    "name": "Economía Financiera Aplicada",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530054"
+    ]
+  },
+  {
+    "code": "530059",
+    "name": "Ética para Economistas",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530050"
+    ]
+  },
+  {
+    "code": "530060",
+    "name": "Evaluación Privada de Proyectos",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "530054"
+    ]
+  },
+  {
+    "code": "530026",
+    "name": "Seminario de Investigación II",
+    "cycle": 10,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "530020"
+    ]
+  },
+  {
+    "code": "530063",
+    "name": "Tópicos en Investigación Económica",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "530021"
+    ]
+  },
+  {
+    "code": "4220",
+    "name": "Economía del Comportamiento y Experimental",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530008"
+    ]
+  },
+  {
+    "code": "530056",
+    "name": "Métodos No Paramétricos",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "3185"
+    ]
+  },
+  {
+    "code": "530055",
+    "name": "Economía Ambiental y de los Recursos Naturales",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530047"
+    ]
+  },
+  {
+    "code": "3274",
+    "name": "Regulación",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530010"
+    ]
+  },
+  {
+    "code": "2123",
+    "name": "Gestión del Riesgo",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530046"
+    ]
+  },
+  {
+    "code": "530061",
+    "name": "Economía y Finanzas para Programas de Extensión",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530051"
+    ]
+  },
+  {
+    "code": "530019",
+    "name": "Econometría Aplicada a las Finanzas",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530053",
+      "530054"
+    ]
+  },
+  {
+    "code": "3276",
+    "name": "Herramientas Informáticas para las Finanzas",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530052"
+    ]
+  },
+  {
+    "code": "3319",
+    "name": "Gestión de Inversiones I",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530054"
+    ]
+  },
+  {
+    "code": "530062",
+    "name": "Teoría de Juegos Cooperativos",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530053"
+    ]
+  },
+  {
+    "code": "530064",
+    "name": "Ciencia de Datos Aplicada",
+    "cycle": 6,
+    "credits": 2,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 145
+  },
+  {
+    "code": "3321",
+    "name": "Gestión de Inversiones II",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "3319"
+    ]
+  },
+  {
+    "code": "3178",
+    "name": "Banca de Inversiones",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530058"
+    ]
+  },
+  {
+    "code": "3254",
+    "name": "Instrumentos Financieros",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530058"
+    ]
+  },
+  {
+    "code": "530057",
+    "name": "Tópicos Especiales en Economía Social y Pública",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530021"
+    ]
+  },
+  {
+    "code": "530065",
+    "name": "Evaluación Social y Pública de Proyectos",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530060"
+    ]
+  },
+  {
+    "code": "530030",
+    "name": "Ética para las Finanzas",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "530059"
+    ]
+  },
+  {
+    "code": "520074",
+    "name": "Seguridad, Salud Ocupacional y Bienestar Organizacional",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 165
+  }
+]

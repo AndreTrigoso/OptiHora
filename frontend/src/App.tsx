@@ -1,14 +1,16 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { CheckCircle2, Info } from 'lucide-react';
 import { ConfigPanel } from './components/ConfigPanel';
 import { CourseModal } from './components/CourseModal';
 import { ImportUlimaModal } from './components/ImportUlimaModal';
+import type { MainTab } from './components/MainNavTabs';
+import { MallaView } from './components/MallaView';
 import { OnboardingScreen } from './components/OnboardingScreen';
 import { PreferencesWizard } from './components/PreferencesWizard';
 import { ProfessorDetailModal } from './components/ProfessorDetailModal';
 import { TopBar } from './components/TopBar';
 import { WeeklyGrid } from './components/WeeklyGrid';
-import { createDemoCourses, DEFAULT_WEIGHTS } from './data/demoData';
+import { DEFAULT_WEIGHTS } from './data/scheduleDefaults';
 import { initEngine, optimizeSchedule } from './engine/wasmBridge';
 import type { MiUlimaParseResult } from './services/miUlimaParser';
 import type {
@@ -36,8 +38,9 @@ interface ToastState {
 }
 
 export function App() {
+  const [activeTab, setActiveTab] = useState<MainTab>('schedule');
   const [screen, setScreen] = useState<AppScreen>('onboarding');
-  const [courses, setCourses] = useState<Course[]>(() => createDemoCourses());
+  const [courses, setCourses] = useState<Course[]>([]);
   const [weights, setWeights] = useState<Weights>(() => ({ ...DEFAULT_WEIGHTS }));
   const [blockedMask, setBlockedMask] = useState<WeekMask>(() => EMPTY_WEEK_MASK());
   const [solverResult, setSolverResult] = useState<SolverResult | null>(null);
@@ -45,7 +48,6 @@ export function App() {
   const [isOptimizing, setIsOptimizing] = useState(false);
 
   const [importSummary, setImportSummary] = useState<MiUlimaParseResult | null>(null);
-  const [isDemoSession, setIsDemoSession] = useState(true);
 
   const [modalOpen, setModalOpen] = useState(false);
   const [editingCourse, setEditingCourse] = useState<Course | null>(null);
@@ -111,18 +113,7 @@ export function App() {
   const handleOnboardingHtmlParsed = (result: MiUlimaParseResult) => {
     setCourses(result.courses);
     setImportSummary(result);
-    setIsDemoSession(false);
     setBlockedMask(EMPTY_WEEK_MASK());
-    setScreen('wizard');
-  };
-
-  // Pantalla 1 -> Pantalla 2 (Probar con Ciclo Demo)
-  const handleStartDemo = () => {
-    setCourses(createDemoCourses());
-    setImportSummary(null);
-    setIsDemoSession(true);
-    setBlockedMask(EMPTY_WEEK_MASK());
-    setWeights({ ...DEFAULT_WEIGHTS });
     setScreen('wizard');
   };
 
@@ -136,16 +127,16 @@ export function App() {
     showToast(`Horario óptimo generado para ${activeCount} cursos`);
   };
 
-  // Desde Workspace: subir otro .html abre el Wizard con los nuevos cursos
+  // Desde Workspace o Mi Malla: subir otro .html abre el Wizard en Armar Horario
   const handleConfirmUlimaModalImport = (
     importedCourses: Course[],
     parseResult: MiUlimaParseResult
   ) => {
     setCourses(importedCourses);
     setImportSummary(parseResult);
-    setIsDemoSession(false);
     setBlockedMask(EMPTY_WEEK_MASK());
     setImportUlimaOpen(false);
+    setActiveTab('schedule');
     setScreen('wizard');
   };
 
@@ -293,18 +284,63 @@ export function App() {
 
   const activeSolution = solverResult?.solutions[selectedRankIndex] ?? null;
 
+  const eligibleCodes = useMemo(() => {
+    if (!importSummary) return new Set<string>();
+    return new Set(importSummary.courses.map((c) => c.code.trim()));
+  }, [importSummary]);
+
   const handleExportIcs = () => {
     if (!activeSolution) return;
     downloadICS(courses, activeSolution);
     showToast(`Descargado OptiHora_Opcion_${activeSolution.rank}.ics para Google Calendar`);
   };
 
+  // Pestaña: Mi Malla Curricular
+  if (activeTab === 'malla') {
+    return (
+      <div className="min-h-screen bg-[#F5F6F8] text-[#111827]">
+        <TopBar
+          activeTab={activeTab}
+          onTabChange={setActiveTab}
+          canExportIcs={false}
+          showScheduleActions={false}
+          onGoHome={() => {
+            setActiveTab('schedule');
+            setScreen('onboarding');
+          }}
+          onOpenWizard={() => {
+            setActiveTab('schedule');
+            setScreen('wizard');
+          }}
+          onOpenImportUlima={() => setImportUlimaOpen(true)}
+          onExportJson={handleExportJson}
+          onImportJson={handleImportJson}
+          onExportIcs={handleExportIcs}
+        />
+
+        <MallaView
+          eligibleCodes={eligibleCodes}
+          hasUploadedUlima={Boolean(importSummary)}
+          detectedSpecialty={importSummary?.meta.specialty ?? null}
+        />
+
+        {importUlimaOpen && (
+          <ImportUlimaModal
+            onClose={() => setImportUlimaOpen(false)}
+            onConfirmImport={handleConfirmUlimaModalImport}
+          />
+        )}
+      </div>
+    );
+  }
+
   // Pantalla 1: Onboarding y subida de .html
   if (screen === 'onboarding') {
     return (
       <OnboardingScreen
+        activeTab={activeTab}
+        onTabChange={setActiveTab}
         onHtmlParsed={handleOnboardingHtmlParsed}
-        onStartDemo={handleStartDemo}
       />
     );
   }
@@ -313,10 +349,11 @@ export function App() {
   if (screen === 'wizard') {
     return (
       <PreferencesWizard
+        activeTab={activeTab}
+        onTabChange={setActiveTab}
         courses={courses}
         initialWeights={weights}
         importSummary={importSummary}
-        isDemo={isDemoSession}
         onBackToOnboarding={() => setScreen('onboarding')}
         onComplete={handleWizardComplete}
       />
@@ -327,6 +364,8 @@ export function App() {
   return (
     <div className="min-h-screen bg-[#F5F6F8] text-[#111827]">
       <TopBar
+        activeTab={activeTab}
+        onTabChange={setActiveTab}
         canExportIcs={Boolean(activeSolution)}
         onGoHome={() => setScreen('onboarding')}
         onOpenWizard={() => setScreen('wizard')}

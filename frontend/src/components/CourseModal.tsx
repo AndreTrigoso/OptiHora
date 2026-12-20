@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ExternalLink, Plus, Search, Trash2, X } from 'lucide-react';
-import { COURSE_PALETTES } from '../data/demoData';
+import { COURSE_PALETTES } from '../data/scheduleDefaults';
 import { useUlimaProfs, type UlimaProfessor } from '../services/ulimaProfs';
 import type { Course, Modality, Section, TimeBlock } from '../types/schedule';
 import { blocksToMask, DAY_NAMES, NUM_SLOTS, slotToTime } from '../utils/bitmask';

@@ -9,7 +9,7 @@ import {
   User,
   X,
 } from 'lucide-react';
-import { getCoursePalette } from '../data/demoData';
+import { getCoursePalette } from '../data/scheduleDefaults';
 import { useUlimaProfs } from '../services/ulimaProfs';
 import type { Course, Section } from '../types/schedule';
 import { formatBlockLabel } from '../utils/bitmask';

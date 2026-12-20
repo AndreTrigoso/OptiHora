@@ -1,0 +1,622 @@
+[
+  {
+    "code": "510003",
+    "name": "Lenguaje yComunicación I",
+    "cycle": 1,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510005",
+    "name": "Introducción ala Ingeniería",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6505",
+    "name": "Desarrollo Personal ySocial",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6508",
+    "name": "Metodologías de la Investigación",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510004",
+    "name": "Ética Cívica",
+    "cycle": 1,
+    "credits": 2,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6382",
+    "name": "Matemática Básica",
+    "cycle": 1,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6511",
+    "name": "Lenguaje yComunicación II",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "6512",
+    "name": "Procesos Sociales yPolíticos",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6384",
+    "name": "Álgebra Lineal",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6382"
+    ]
+  },
+  {
+    "code": "6510",
+    "name": "Economía y Empresa",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6513",
+    "name": "Temas de Filosofía",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6503",
+    "name": "Cálculo I",
+    "cycle": 2,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "6382"
+    ]
+  },
+  {
+    "code": "560040",
+    "name": "Inteligencia Artificial Aplicada",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-301",
+    "name": "Sistemas de Información Geográfica",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-302",
+    "name": "Fundamentos de Programación",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-303",
+    "name": "Física I",
+    "cycle": 3,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "6503"
+    ]
+  },
+  {
+    "code": "5643",
+    "name": "Química General",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "560042",
+    "name": "Cálculo II",
+    "cycle": 3,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "6503"
+    ]
+  },
+  {
+    "code": "AMB-404",
+    "name": "Principios de Ingeniería Sostenible",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "AMB-302"
+    ]
+  },
+  {
+    "code": "AMB-405",
+    "name": "Estadística y Probabilidad",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "560042"
+    ]
+  },
+  {
+    "code": "AMB-406",
+    "name": "Biología Ambiental",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-407",
+    "name": "Física II",
+    "cycle": 4,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "AMB-303"
+    ]
+  },
+  {
+    "code": "AMB-408",
+    "name": "Química Ambiental",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "5643"
+    ]
+  },
+  {
+    "code": "AMB-409",
+    "name": "Cálculo III",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "560042"
+    ]
+  },
+  {
+    "code": "AMB-510",
+    "name": "Estadística Aplicada",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "AMB-405"
+    ]
+  },
+  {
+    "code": "AMB-511",
+    "name": "Derecho YLegislación Ambiental",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "AMB-404"
+    ]
+  },
+  {
+    "code": "AMB-512",
+    "name": "Cambio Climático",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-513",
+    "name": "Termodinámica",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-514",
+    "name": "Ciencia del Suelo",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "AMB-408"
+    ]
+  },
+  {
+    "code": "AMB-515",
+    "name": "Técnicas Instrumentales de Análisis",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "AMB-408"
+    ]
+  },
+  {
+    "code": "AMB-616",
+    "name": "Gestión Sostenible de Residuos",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "AMB-511"
+    ]
+  },
+  {
+    "code": "AMB-617",
+    "name": "Costeo de Proyectos Ambientales",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-618",
+    "name": "Técnicas de Control de Contaminación del Aire",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "AMB-510"
+    ]
+  },
+  {
+    "code": "AMB-619",
+    "name": "Energías Renovables",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "AMB-407"
+    ]
+  },
+  {
+    "code": "AMB-620",
+    "name": "Mecánica de Fluidos",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "AMB-407"
+    ]
+  },
+  {
+    "code": "AMB-621",
+    "name": "Microbiología Ambiental",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "AMB-406"
+    ]
+  },
+  {
+    "code": "AMB-722",
+    "name": "Medio Ambiente ySociedad",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-723",
+    "name": "Recursos Naturales yEcosistemas",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-724",
+    "name": "Técnicas de Control de la Contaminación del Agua",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "AMB-620"
+    ]
+  },
+  {
+    "code": "AMB-725",
+    "name": "Ética yResponsabilidad Social",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-726",
+    "name": "Sistemas Integrados de Gestión",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "AMB-511"
+    ]
+  },
+  {
+    "code": "AMB-727",
+    "name": "Economía Ambiental",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "AMB-617"
+    ]
+  },
+  {
+    "code": "AMB-828",
+    "name": "Evaluación del Impacto Ambiental",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "AMB-723"
+    ]
+  },
+  {
+    "code": "AMB-829",
+    "name": "Hidrología",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-830",
+    "name": "Técnicas de Control de la Contaminación del Suelo",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "AMB-723"
+    ]
+  },
+  {
+    "code": "AMB-831",
+    "name": "Inteligencia de Negocios",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-832",
+    "name": "Gestión de Recursos Energéticos",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-933",
+    "name": "Ecotoxicología Ambiental",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-934",
+    "name": "Proyecto De Ingeniería Aplicada I Formulación Y Diseño De Proyectos Sostenibles",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "AMB-828",
+      "AMB-831"
+    ]
+  },
+  {
+    "code": "AMB-1035",
+    "name": "Proyecto de Ingeniería Aplicada II",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-1036",
+    "name": "Restauración y Compensación Ambiental",
+    "cycle": 10,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-1037",
+    "name": "Gestión de Proyectos",
+    "cycle": 10,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "AMB-938",
+    "name": "Servicios Ecosistémicos",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 80
+  },
+  {
+    "code": "AMB-939",
+    "name": "Ecología",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 80
+  },
+  {
+    "code": "AMB-940",
+    "name": "Economía Circular",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 80
+  },
+  {
+    "code": "AMB-941",
+    "name": "Análisis del Ciclo de Vida",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 80
+  },
+  {
+    "code": "AMB-942",
+    "name": "Tecnología Solar Fotovoltaica",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 80
+  },
+  {
+    "code": "AMB-943",
+    "name": "Calidad de Aire Interior Evaluación de Riesgos y Gestión de Productos",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 100
+  },
+  {
+    "code": "AMB-944",
+    "name": "Químicos Peligrosos Deterioro Ambiental y Salud Humana",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 100
+  },
+  {
+    "code": "AMB-945",
+    "name": "Logistics With Green & Sustainable Supply Chain",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 100
+  },
+  {
+    "code": "AMB-946",
+    "name": "Prevención yNegociación de Conflictos Ambientales",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 100
+  },
+  {
+    "code": "AMB-947",
+    "name": "Gestión de Riesgos Ambientales",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 100
+  },
+  {
+    "code": "AMB-948",
+    "name": "Estrategias Empresariales para la Descarbonización",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 100
+  },
+  {
+    "code": "AMB-949",
+    "name": "Biotecnología Ambiental",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 100
+  },
+  {
+    "code": "AMB-950",
+    "name": "Diseño yPrototipado",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 100
+  },
+  {
+    "code": "AMB-951",
+    "name": "Aplicaciones de Iot´S para la Sostenibilidad Ambiental",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 100
+  },
+  {
+    "code": "AMB-952",
+    "name": "Modelamiento y Simulación de Sistemas Ambientales",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 120
+  },
+  {
+    "code": "AMB-953",
+    "name": "Tecnologías para la Biorremediación",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 120
+  },
+  {
+    "code": "AMB-954",
+    "name": "Manejo de Sitios Contaminados",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 120
+  }
+]

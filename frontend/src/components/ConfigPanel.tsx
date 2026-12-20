@@ -10,7 +10,7 @@ import {
   Trash2,
   Zap,
 } from 'lucide-react';
-import { getCoursePalette } from '../data/demoData';
+import { getCoursePalette } from '../data/scheduleDefaults';
 import { useUlimaProfs } from '../services/ulimaProfs';
 import type { Course, Section, Weights } from '../types/schedule';
 import { formatBlockLabel } from '../utils/bitmask';

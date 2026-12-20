@@ -1,0 +1,703 @@
+[
+  {
+    "code": "510003",
+    "name": "Lenguaje y Comunicación I",
+    "cycle": 1,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510005",
+    "name": "Introducción a la Ingeniería",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510006",
+    "name": "Procesos Psicológicos",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6508",
+    "name": "Metodologías de Investigación",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510007",
+    "name": "Ética Ciudadana",
+    "cycle": 1,
+    "credits": 2,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510014",
+    "name": "Precálculo",
+    "cycle": 1,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6511",
+    "name": "Lenguaje y Comunicación II",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "510011",
+    "name": "Introducción al Comercio Internacional",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6384",
+    "name": "Álgebra Lineal",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510014"
+    ]
+  },
+  {
+    "code": "510015",
+    "name": "Fundamentos de Economía",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510010",
+    "name": "Filosofía Aplicada",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6503",
+    "name": "Cálculo I",
+    "cycle": 2,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "510014"
+    ]
+  },
+  {
+    "code": "560042",
+    "name": "Cálculo II",
+    "cycle": 3,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "6503"
+    ]
+  },
+  {
+    "code": "560038",
+    "name": "Sistemas Organizacionales / Organizational Systems",
+    "cycle": 3,
+    "credits": 2,
+    "type": "O",
+    "prereqs": [
+      "510015"
+    ]
+  },
+  {
+    "code": "650053",
+    "name": "Física para Sistemas",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "650054",
+    "name": "Introducción a la Programación",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "560040",
+    "name": "Inteligencia Artificial Aplicada",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "650055",
+    "name": "Estructuras Discretas de Computación",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "560047",
+    "name": "Cálculo III",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "560042"
+    ]
+  },
+  {
+    "code": "560046",
+    "name": "Estadística y Probabilidad",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6503"
+    ]
+  },
+  {
+    "code": "650008",
+    "name": "Modelación e Integración de Sistemas",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "560040"
+    ]
+  },
+  {
+    "code": "650056",
+    "name": "Arquitectura de Computadoras",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650053"
+    ]
+  },
+  {
+    "code": "560043",
+    "name": "Costeo de Operaciones",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "560038"
+    ]
+  },
+  {
+    "code": "650086",
+    "name": "Programación Orientada a Objetos",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650055",
+      "650054"
+    ]
+  },
+  {
+    "code": "560048",
+    "name": "Investigación de Operaciones I",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "560047"
+    ]
+  },
+  {
+    "code": "650057",
+    "name": "Sistemas Operativos",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650056"
+    ]
+  },
+  {
+    "code": "650058",
+    "name": "Estadística Aplicada",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "560046"
+    ]
+  },
+  {
+    "code": "SIS-501",
+    "name": "Desarrollo de Competencias Gerenciales",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "650059",
+    "name": "Estructuras de Datos I",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650086"
+    ]
+  },
+  {
+    "code": "650060",
+    "name": "Modelamiento de Base de Datos",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650086"
+    ]
+  },
+  {
+    "code": "650010",
+    "name": "Ingeniería de Procesos de Negocio",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "560048"
+    ]
+  },
+  {
+    "code": "650015",
+    "name": "Redes de Computadoras",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650057"
+    ]
+  },
+  {
+    "code": "650018",
+    "name": "Simulación",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "650008"
+    ]
+  },
+  {
+    "code": "650061",
+    "name": "Estructuras de Datos II",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650059"
+    ]
+  },
+  {
+    "code": "650022",
+    "name": "Programación Web",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "650059"
+    ]
+  },
+  {
+    "code": "650016",
+    "name": "Gestión Financiera",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "560043"
+    ]
+  },
+  {
+    "code": "650062",
+    "name": "Sistemas de Inteligencia Empresarial",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650060"
+    ]
+  },
+  {
+    "code": "650019",
+    "name": "Gestión de Operaciones",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "650010"
+    ]
+  },
+  {
+    "code": "650063",
+    "name": "Ingeniería de Software I",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650060"
+    ]
+  },
+  {
+    "code": "650064",
+    "name": "Aprendizaje de Máquina / Machine Learning",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650058"
+    ]
+  },
+  {
+    "code": "650065",
+    "name": "Ciberseguridad / Cybersecurity",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650015"
+    ]
+  },
+  {
+    "code": "650066",
+    "name": "Propuesta de Investigación",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "650018"
+    ]
+  },
+  {
+    "code": "650028",
+    "name": "Sistemas ERP",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "650019"
+    ]
+  },
+  {
+    "code": "650042",
+    "name": "Auditoría y Control de Sistemas",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "650016"
+    ]
+  },
+  {
+    "code": "1327",
+    "name": "Ingeniería de Software II",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650063"
+    ]
+  },
+  {
+    "code": "650033",
+    "name": "Planeamiento Estratégico",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "5674",
+    "name": "Gestión de Proyectos",
+    "cycle": 9,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "650042"
+    ]
+  },
+  {
+    "code": "650035",
+    "name": "Seminario de Investigación I",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650066"
+    ]
+  },
+  {
+    "code": "650067",
+    "name": "Seguridad de Sistemas",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650065"
+    ]
+  },
+  {
+    "code": "650040",
+    "name": "Seminario de Investigación II",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "650035"
+    ]
+  },
+  {
+    "code": "650068",
+    "name": "Gestión de Servicios Digitales",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "650069",
+    "name": "Proyecto Integrador de Sistemas",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "5674"
+    ]
+  },
+  {
+    "code": "650070",
+    "name": "Paradigmas de Programación",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  },
+  {
+    "code": "650012",
+    "name": "Internet de las Cosas / Internet of Things",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  },
+  {
+    "code": "650071",
+    "name": "Gestión de Base de Datos",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  },
+  {
+    "code": "650072",
+    "name": "Análisis y Diseño de Algoritmos",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "650061"
+    ],
+    "minCredits": 106
+  },
+  {
+    "code": "650073",
+    "name": "Redes Avanzadas",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "650015"
+    ],
+    "minCredits": 106
+  },
+  {
+    "code": "650074",
+    "name": "Ingeniería del Conocimiento",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  },
+  {
+    "code": "650075",
+    "name": "Deep Learning",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "650064"
+    ],
+    "minCredits": 106
+  },
+  {
+    "code": "650030",
+    "name": "Programación Móvil",
+    "cycle": 7,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "650022"
+    ],
+    "minCredits": 106
+  },
+  {
+    "code": "650076",
+    "name": "Tópicos Avanzados en Ciberseguridad",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "650065"
+    ],
+    "minCredits": 106
+  },
+  {
+    "code": "650077",
+    "name": "Sistemas Distribuidos",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  },
+  {
+    "code": "650044",
+    "name": "Analítica con Big Data",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "650062"
+    ],
+    "minCredits": 106
+  },
+  {
+    "code": "650078",
+    "name": "Analítica de Negocios",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  },
+  {
+    "code": "650079",
+    "name": "Proyecto de Desarrollo de Software",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  },
+  {
+    "code": "650025",
+    "name": "Computación en la Nube",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  },
+  {
+    "code": "650080",
+    "name": "Innovación Digital",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  },
+  {
+    "code": "650081",
+    "name": "Proyecto de Videojuegos",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  },
+  {
+    "code": "650082",
+    "name": "Arquitectura Empresarial",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "650033"
+    ],
+    "minCredits": 106
+  },
+  {
+    "code": "650011",
+    "name": "Interacción Humano Computadora / Human Computer Interaction",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  },
+  {
+    "code": "650083",
+    "name": "Arquitectura de Tecnologías de la Información",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  },
+  {
+    "code": "650084",
+    "name": "DevOps",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  },
+  {
+    "code": "650085",
+    "name": "Arquitectura de Software",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  },
+  {
+    "code": "520074",
+    "name": "Seguridad, Salud Ocupacional y Bienestar Organizacional",
+    "cycle": 6,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 106
+  }
+]

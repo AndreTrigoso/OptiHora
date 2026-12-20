@@ -1,0 +1,705 @@
+[
+  {
+    "code": "510003",
+    "name": "Lenguaje y Comunicación I",
+    "cycle": 1,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510006",
+    "name": "Procesos Psicológicos",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510007",
+    "name": "Ética Ciudadana",
+    "cycle": 1,
+    "credits": 2,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510005",
+    "name": "Introducción a la Ingeniería",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6508",
+    "name": "Metodologías de Investigación",
+    "cycle": 1,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510014",
+    "name": "Precálculo",
+    "cycle": 1,
+    "credits": 5,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6505",
+    "name": "Lenguaje y Comunicación II",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510003"
+    ]
+  },
+  {
+    "code": "510010",
+    "name": "Filosofía Aplicada",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510015",
+    "name": "Fundamentos de Economía",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "510011",
+    "name": "Introducción al Comercio Internacional",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "6384",
+    "name": "Álgebra Lineal",
+    "cycle": 2,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "510014"
+    ]
+  },
+  {
+    "code": "6503",
+    "name": "Cálculo I",
+    "cycle": 2,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "510014"
+    ]
+  },
+  {
+    "code": "1459",
+    "name": "Cálculo II",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6503"
+    ]
+  },
+  {
+    "code": "710042",
+    "name": "Topografía",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "710081",
+    "name": "Probabilidad y Estadística Aplicada",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "6503"
+    ]
+  },
+  {
+    "code": "710072",
+    "name": "Ingeniería Gráfica",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "710085",
+    "name": "Química Aplicada",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "1472",
+    "name": "Física I",
+    "cycle": 3,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "6384"
+    ]
+  },
+  {
+    "code": "560040",
+    "name": "Inteligencia Artificial Aplicada",
+    "cycle": 3,
+    "credits": 3,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "710086",
+    "name": "Tecnología de Construcción I",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": []
+  },
+  {
+    "code": "710087",
+    "name": "Geología Aplicada",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710042"
+    ]
+  },
+  {
+    "code": "710073",
+    "name": "Modelación de Información de Edificaciones I",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710072"
+    ]
+  },
+  {
+    "code": "710088",
+    "name": "Física II",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "1472"
+    ]
+  },
+  {
+    "code": "710051",
+    "name": "Ecuaciones Diferenciales",
+    "cycle": 4,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "1459"
+    ]
+  },
+  {
+    "code": "710010",
+    "name": "Tecnología del Concreto",
+    "cycle": 4,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "710085"
+    ]
+  },
+  {
+    "code": "710006",
+    "name": "Programación Digital",
+    "cycle": 5,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "710081"
+    ]
+  },
+  {
+    "code": "710014",
+    "name": "Mecánica de Suelos I",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710087"
+    ]
+  },
+  {
+    "code": "710011",
+    "name": "Dinámica",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710051"
+    ]
+  },
+  {
+    "code": "710074",
+    "name": "Modelación de Información de Edificaciones II",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710073"
+    ]
+  },
+  {
+    "code": "710009",
+    "name": "Estática",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "1472"
+    ]
+  },
+  {
+    "code": "710089",
+    "name": "Tecnología de Construcción II",
+    "cycle": 5,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710086"
+    ]
+  },
+  {
+    "code": "710053",
+    "name": "Ingeniería Ambiental",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "710089"
+    ]
+  },
+  {
+    "code": "710019",
+    "name": "Mecánica de Suelos II",
+    "cycle": 6,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710014"
+    ]
+  },
+  {
+    "code": "710090",
+    "name": "Tecnología de los Materiales",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "710010"
+    ]
+  },
+  {
+    "code": "710091",
+    "name": "Instalaciones en Edificaciones",
+    "cycle": 6,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "710074",
+      "710088"
+    ]
+  },
+  {
+    "code": "710092",
+    "name": "Resistencia de Materiales",
+    "cycle": 6,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "710009"
+    ]
+  },
+  {
+    "code": "710093",
+    "name": "Costos y Presupuestos",
+    "cycle": 6,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "710086"
+    ]
+  },
+  {
+    "code": "710016",
+    "name": "Mecánica de Fluidos",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710011"
+    ]
+  },
+  {
+    "code": "710094",
+    "name": "Gestión de Proyectos de Construcción",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710093"
+    ]
+  },
+  {
+    "code": "710024",
+    "name": "Ingeniería de Transporte I",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "710019"
+    ]
+  },
+  {
+    "code": "710095",
+    "name": "Fundamentos del Planeamiento Urbano y Regional",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "710089"
+    ]
+  },
+  {
+    "code": "710026",
+    "name": "Análisis Estructural I",
+    "cycle": 7,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710092"
+    ]
+  },
+  {
+    "code": "710096",
+    "name": "Ética, Liderazgo y Responsabilidad Social",
+    "cycle": 7,
+    "credits": 2,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 120
+  },
+  {
+    "code": "710045",
+    "name": "Métodos Numéricos",
+    "cycle": 7,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "710006"
+    ]
+  },
+  {
+    "code": "710059",
+    "name": "Hidráulica",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710016"
+    ]
+  },
+  {
+    "code": "710047",
+    "name": "Gestión de Proyectos de Operación y Mantenimiento",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "710094"
+    ]
+  },
+  {
+    "code": "710078",
+    "name": "Gestión Estratégica de Contratos",
+    "cycle": 8,
+    "credits": 3,
+    "type": "O",
+    "prereqs": [
+      "710094"
+    ]
+  },
+  {
+    "code": "710060",
+    "name": "Concreto Armado I",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710092"
+    ]
+  },
+  {
+    "code": "710031",
+    "name": "Ingeniería Sismorresistente",
+    "cycle": 8,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710026"
+    ]
+  },
+  {
+    "code": "710027",
+    "name": "Hidrología",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710059"
+    ]
+  },
+  {
+    "code": "710028",
+    "name": "Seminario De Investigación I",
+    "cycle": 9,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [],
+    "minCredits": 160
+  },
+  {
+    "code": "710036",
+    "name": "Seminario de Investigación II",
+    "cycle": 10,
+    "credits": 4,
+    "type": "O",
+    "prereqs": [
+      "710028"
+    ]
+  },
+  {
+    "code": "710099",
+    "name": "Estructuras Metálicas",
+    "cycle": 10,
+    "credits": 5,
+    "type": "O",
+    "prereqs": [
+      "710026"
+    ]
+  },
+  {
+    "code": "710083",
+    "name": "Gestión de Calidad",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 130
+  },
+  {
+    "code": "710097",
+    "name": "Diseño y Construcción Virtual",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "710094"
+    ]
+  },
+  {
+    "code": "710034",
+    "name": "Análisis Estructural II",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "710026"
+    ]
+  },
+  {
+    "code": "710082",
+    "name": "Geomática",
+    "cycle": 8,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 130
+  },
+  {
+    "code": "710046",
+    "name": "Gestión de Seguridad y Salud en el Trabajo",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 150
+  },
+  {
+    "code": "710065",
+    "name": "Concreto Armado II",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "710060"
+    ]
+  },
+  {
+    "code": "710066",
+    "name": "Concreto Preesforzado",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "710060"
+    ]
+  },
+  {
+    "code": "710021",
+    "name": "Abastecimiento de Agua y Saneamiento",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "710059"
+    ]
+  },
+  {
+    "code": "710039",
+    "name": "Puentes",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "710060"
+    ]
+  },
+  {
+    "code": "710048",
+    "name": "Túneles",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 150
+  },
+  {
+    "code": "710079",
+    "name": "Gestión de Riesgos de Desastres",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "710095"
+    ]
+  },
+  {
+    "code": "710084",
+    "name": "Geotecnia en Infraestructura de Transporte",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "710024"
+    ]
+  },
+  {
+    "code": "710098",
+    "name": "Productividad en Obras",
+    "cycle": 9,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "710094"
+    ]
+  },
+  {
+    "code": "710101",
+    "name": "Ingeniería de los Recursos Hidráulicos",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "710027"
+    ]
+  },
+  {
+    "code": "710100",
+    "name": "Albañilería",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 170
+  },
+  {
+    "code": "710070",
+    "name": "Gestión y Desarrollo Inmobiliario",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 170
+  },
+  {
+    "code": "710080",
+    "name": "Gestión de Riesgos en Proyectos",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 170
+  },
+  {
+    "code": "710102",
+    "name": "Ingeniería de Transporte II",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "710024"
+    ]
+  },
+  {
+    "code": "710069",
+    "name": "Infraestructuras Sostenibles",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "710047"
+    ]
+  },
+  {
+    "code": "710064",
+    "name": "Pavimentos",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [
+      "710024"
+    ]
+  },
+  {
+    "code": "520074",
+    "name": "Seguridad, Salud Ocupacional y Bienestar Organizacional",
+    "cycle": 10,
+    "credits": 3,
+    "type": "E",
+    "prereqs": [],
+    "minCredits": 170
+  }
+]
