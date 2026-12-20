@@ -1,0 +1,11 @@
+# Build outputs & binaries
+engine/*.exe
+engine/*.o
+engine/*.out
+frontend/dist/
+frontend/node_modules/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log

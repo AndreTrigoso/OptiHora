@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #f5f6f8;
+    color: #111827;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.ulima-surface {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 1px 3px 0 rgba(17, 24, 39, 0.05), 0 1px 2px -1px rgba(17, 24, 39, 0.04);
+}
+
+.blocked-stripe {
+  background-color: #fef2f2;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(239, 68, 68, 0.16),
+    rgba(239, 68, 68, 0.16) 5px,
+    rgba(254, 242, 242, 0.85) 5px,
+    rgba(254, 242, 242, 0.85) 10px
+  );
+  border-color: #fecaca;
+}
+
+/* Custom Range Sliders (ULima Orange) */
+input[type='range'].opti-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #e5e7eb;
+  outline: none;
+}
+
+input[type='range'].opti-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 17px;
+  height: 17px;
+  border-radius: 9999px;
+  background: #f26522;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(242, 101, 34, 0.45);
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+input[type='range'].opti-slider::-webkit-slider-thumb:hover {
+  background: #d95314;
+  transform: scale(1.12);
+}
+
+input[type='range'].opti-slider::-moz-range-thumb {
+  width: 17px;
+  height: 17px;
+  border-radius: 9999px;
+  background: #f26522;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(242, 101, 34, 0.45);
+  cursor: pointer;
+}
+
+/* Subtle light scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+@keyframes floatDrag {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(42px, 14px) scale(0.96);
+  }
+}
+
+.animate-float-drag {
+  animation: floatDrag 2.2s ease-in-out infinite;
+}
